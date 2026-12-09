@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FullCalendar styles via CDN to avoid package subpath export issues */
+@import url('https://cdn.jsdelivr.net/npm/@fullcalendar/core@6.1.19/index.css');
+@import url('https://cdn.jsdelivr.net/npm/@fullcalendar/daygrid@6.1.19/index.css');
+@import url('https://cdn.jsdelivr.net/npm/@fullcalendar/timegrid@6.1.19/index.css');
+@import url('https://cdn.jsdelivr.net/npm/@fullcalendar/list@6.1.19/index.css');
+@import url('https://cdn.jsdelivr.net/npm/@fullcalendar/timeline@6.1.19/index.css');
+
+/* CalendarV2 styles moved to src/pages/CalendarV2/style.css */
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.MuiPaper-root::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.MuiPaper-root {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}

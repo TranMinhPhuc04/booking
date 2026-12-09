@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [{ "path": "./tsconfig.app.json" }, { "path": "./tsconfig.node.json" }],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "react-jsx", // or "react" if you're using React <17
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "strict": true,
+    "paths": {
+      "~/*": ["src/*"],
+      "@/*": ["src/*"]
+    }
+  }
+}

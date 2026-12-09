@@ -1,0 +1,214 @@
+/* CalendarV2 scoped overrides */
+
+/* 30-minute slot row height */
+.fc-timegrid-slot {
+  height: 32px !important;
+  min-height: 32px !important;
+}
+
+
+
+/* Resource column headers: Booking_Process avatar style (tĩnh) */
+.fc-col-header-cell .fc-col-header-cell-cushion {
+  padding: 0 !important;
+}
+
+.booking-col-header {
+  display: flex;
+  gap: 4px;
+  padding: 0px;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  .booking-col-header__content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px;
+
+    .booking-col-header__avatar {
+      width: 24px;
+      height: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 9999px;
+      background: #fefaf5;
+      border: 0.5px solid #f9dbaf;
+      color: #ef6820;
+      font-family: Inter, system-ui, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 11px;
+    }
+
+    .booking-col-header__info {
+      display: flex;
+      flex-direction: column;
+      @apply flex-1 text-left;
+
+    }
+
+    .booking-col-header__name {
+      color: #181d27;
+      font-family: Inter, system-ui, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+    }
+
+    .booking-col-header__revenue {
+      color: #535862;
+      font-family: Inter, system-ui, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 18px;
+    }
+  }
+}
+
+.booking-col-header__menu {
+  color: #697586;
+  font-size: 16px;
+  line-height: 1;
+  cursor: default;
+}
+
+/* Override yellow background (business hours / background events) */
+.fc-bg-event,
+.fc-bg-event .fc-event-bg {
+  background-color: #fff !important;
+  opacity: 1 !important;
+}
+
+.fc-non-business {
+  background-color: #fff !important;
+}
+
+.fc-col-header-cell {
+  min-height: 52px;
+  height: 52px;
+}
+
+.fc-timegrid-slot.fc-timegrid-slot-label.fc-scrollgrid-shrink {
+  border: unset;
+}
+
+.fc-timegrid-slot-lane {
+  background-color: #FFF;
+}
+
+/* Minimum width for resource columns (therapist columns) - moved to .calendar-layout section below */
+
+
+
+.calendar-layout {
+  /* Container for calendar - allow FullCalendar to handle its own scrolling */
+  width: 100%;
+
+  /* Scrollgrid - let FullCalendar handle horizontal scroll when dayMinWidth is set */
+  .fc-scrollgrid {
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    max-width: 100%;
+  }
+
+  .fc-scroller {
+    overflow: auto !important;
+  }
+
+  /* Ensure table body and rows don't force width */
+  .fc-scrollgrid-sync-table tbody,
+  .fc-scrollgrid-sync-table tr {
+    width: auto !important;
+  }
+
+  /* Ensure table cells don't force width */
+  .fc-scrollgrid-sync-table td,
+  .fc-scrollgrid-sync-table th {
+    width: auto !important;
+  }
+
+  /* Ensure scrollgrid sync wrapper fills width */
+  .fc-scrollgrid-sync-inner {
+    height: 100%;
+    width: 100% !important;
+
+    .fc-col-header-cell-cushion {
+      width: 100%;
+      padding: 0px;
+      height: 100%;
+      display: block;
+    }
+  }
+
+  .fc-timegrid-col {
+    width: auto !important;
+    min-width: 180px !important;
+    max-width: none !important;
+    flex: 0 0 auto !important;
+    border-right: 1px solid #E4E7EC;
+  }
+
+  /* Ensure header cells match column width */
+  .fc-col-header-cell,
+  .fc-scrollgrid-sync-table .fc-col-header-cell {
+    width: auto !important;
+    min-width: 180px !important;
+    max-width: none !important;
+    flex: 0 0 auto !important;
+  }
+
+  /* Disabled slots: ngoài giờ làm việc của thợ */
+  /* Overlay được tạo bằng JavaScript */
+  .fc-timegrid-col-frame {
+    position: relative;
+  }
+
+  .fc-slot-disabled-overlay {
+    background-color: #F5F5F5 !important;
+    opacity: 0.6 !important;
+    pointer-events: auto !important;
+    cursor: not-allowed !important;
+  }
+
+  /* Đảm bảo slot disabled không thể tương tác */
+  .fc-timegrid-col:has(.fc-slot-disabled-overlay) {
+    pointer-events: auto;
+  }
+
+  .fc-event {
+    background-color: unset;
+    box-shadow: unset;
+    border: unset;
+  }
+
+  /* Force events to overlap instead of side-by-side layout */
+  .fc-timegrid-event-harness {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+  }
+
+  .fc-timegrid-event {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 2;
+  }
+
+  /* Event that starts first gets higher z-index */
+  .fc-timegrid-event.fc-event-start {
+    z-index: 3;
+  }
+
+  /* Optional: slight layering effect for better visibility */
+  .fc-timegrid-event-harness~.fc-timegrid-event-harness .fc-timegrid-event {
+    transform: translateX(4px);
+    opacity: 0.98;
+  }
+
+  .fc-timegrid-event {
+    transform: unset !important;
+  }
+}

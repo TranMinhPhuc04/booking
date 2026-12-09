@@ -1,0 +1,150 @@
+﻿{
+  "tools": "Công cụ",
+  "changePassword": {
+    "title": "Đổi mật khẩu",
+    "oldPassword": "Mật khẩu cũ",
+    "newPassword": "Mật khẩu mới",
+    "confirmPassword": "Xác nhận mật khẩu",
+    "oldPasswordPlaceholder": "Nhập mật khẩu cũ",
+    "newPasswordPlaceholder": "Nhập mật khẩu mới",
+    "confirmPasswordPlaceholder": "Xác nhận mật khẩu mới",
+    "cancel": "Hủy",
+    "saveChanges": "Lưu thay đổi",
+    "successMessage": "Đổi mật khẩu thành công.",
+    "errorMessage": "Đổi mật khẩu thất bại. Vui lòng thử lại.",
+    "validation": {
+      "oldPasswordRequired": "Vui lòng nhập mật khẩu cũ",
+      "newPasswordRequired": "Vui lòng nhập mật khẩu mới",
+      "confirmPasswordRequired": "Vui lòng xác nhận mật khẩu",
+      "minLength": "Mật khẩu phải có ít nhất 8 ký tự",
+      "passwordsMustMatch": "Mật khẩu không khớp"
+    },
+    "errors": {
+      "default": "Đổi mật khẩu thất bại. Vui lòng thử lại.",
+      "badRequest": "Yêu cầu không hợp lệ. Vui lòng kiểm tra lại.",
+      "new_password_same_as_old": "Mật khẩu mới không được trùng với mật khẩu cũ.",
+      "invalid_old_password": "Mật khẩu cũ không đúng.",
+      "old_password_incorrect": "Mật khẩu cũ không đúng.",
+      "unauthorized": "Phiên đăng nhập hết hạn. Vui lòng đăng nhập lại.",
+      "serverError": "Lỗi máy chủ. Vui lòng thử lại sau."
+    }
+  },
+  "common": {
+    "actions": {
+      "edit": "Chỉnh sửa",
+      "delete": "Xóa",
+      "cancel": "Hủy",
+      "save": "Lưu"
+    },
+    "status": {
+      "loading": "Đang tải..."
+    }
+  },
+  "header": {
+    "nav": {
+      "calendar": "Lịch",
+      "booking-id": "Mã đặt lịch",
+      "tools": "Tiện ích"
+    },
+    "menu-tools": {
+      "storeAndService": {
+        "title": "Cửa hàng & dịch vụ",
+        "businessSetup": {
+          "label": "Cài đặt doanh nghiệp",
+          "description": "Tùy chỉnh thông tin doanh nghiệp, quản lý địa điểm."
+        },
+        "services": {
+          "label": "Dịch vụ",
+          "description": "Tạo và quản lý danh sách dịch vụ cung cấp."
+        },
+        "therapist": {
+          "label": "Chuyên viên",
+          "description": "Quản lý nhân viên thực hiện dịch vụ và điều trị."
+        },
+        "roster": {
+          "label": "Lịch làm việc",
+          "description": "Sắp xếp ca làm và lịch làm việc của nhân viên."
+        }
+      },
+      "revenueAndTransaction": {
+        "title": "Doanh thu & Giao dịch",
+        "revenue": {
+          "label": "Doanh thu",
+          "description": "Quản lý doanh thu tại các chi nhánh hoặc địa điểm."
+        },
+        "transaction": {
+          "label": "Giao dịch",
+          "description": "Ghi nhận lịch sử mua hàng của khách."
+        },
+        "payment": {
+          "label": "Thanh toán",
+          "description": "Quản lý phương thức và quy trình thanh toán."
+        }
+      },
+      "staffAndAccessControl": {
+        "title": "Nhân sự & Truy cập",
+        "roleAccess": {
+          "label": "Phân quyền",
+          "description": "Cài đặt vai trò và quyền truy cập cho nhân viên."
+        },
+        "salesTeams": {
+          "label": "Đội ngũ kinh doanh",
+          "description": "Quản lý nhân viên và nhóm bán hàng."
+        },
+        "chatTools": {
+          "label": "Công cụ trò chuyện",
+          "description": "Trò chuyện, quản lý và hỗ trợ đội ngũ."
+        }
+      },
+      "customerAndRelationship": {
+        "title": "Khách hàng & CSKH",
+        "customer": {
+          "label": "Khách hàng",
+          "description": "Cơ sở dữ liệu khách hàng."
+        },
+        "loyalty": {
+          "label": "Tích điểm / Thành viên",
+          "description": "Chương trình khách hàng thân thiết."
+        },
+        "consentForm": {
+          "label": "Biểu mẫu",
+          "description": "Mẫu xác nhận cho dịch vụ điều trị, các điều khoản bảo mật."
+        },
+        "instructions": {
+          "label": "Hướng dẫn chăm sóc",
+          "description": "Hướng dẫn chăm sóc tiêu chuẩn trước và sau."
+        },
+        "messageTemplate": {
+          "label": "Mẫu tin nhắn",
+          "description": "Mẫu SMS / Email định sẵn."
+        }
+      },
+      "marketingAndCommunication": {
+        "title": "Tiếp thị & Truyền thông",
+        "promotion": {
+          "label": "Khuyến mãi",
+          "description": "Tạo ưu đãi và chiến dịch marketing."
+        },
+        "brand": {
+          "label": "Thương hiệu",
+          "description": "Quản lý hình ảnh và tài liệu nhận diện thương hiệu."
+        }
+      },
+      "legalAndPolicy": {
+        "title": "Pháp lý & Chính sách",
+        "privacyAndTerms": {
+          "label": "Chính sách & Điều khoản",
+          "description": "Quản lý các chính sách và điều khoản pháp lý."
+        }
+      }
+    },
+    "avatar": {
+      "profile": "Hồ sơ",
+      "changePassword": "Đổi mật khẩu",
+      "workspaces": "Nơi làm việc",
+      "personalSettings": "Cài đặt",
+      "helpAndSupport": "Trợ giúp và hỗ trợ",
+      "logout": "Đăng xuất"
+    }
+  }
+}

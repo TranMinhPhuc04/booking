@@ -1,0 +1,104 @@
+{
+  "title": "Services Group",
+  "searchPlaceholder": "Search service groups...",
+  "filters": {
+    "tag": {
+      "all": "All",
+      "others": "Others",
+      "popular": "Popular"
+    },
+    "visibility": {
+      "public": "Public",
+      "private": "Private",
+      "clear": "Clear"
+    }
+  },
+  "breadcrumbs": {
+    "edit": "Edit Service Group",
+    "create": "Create Service Group",
+    "list": "Service Group"
+  },
+  "create": {
+    "title": "Create Service Group",
+    "heading": "Create Service Group",
+    "fields": {
+      "name": {
+        "label": "Service group name*",
+        "placeholder": "Enter service group name"
+      },
+      "consentForm": {
+        "label": "Consent Form*"
+      },
+      "visibility": {
+        "label": "Visibility*",
+        "public": "Public",
+        "private": "Private"
+      },
+      "tag": {
+        "label": "Tag*",
+        "placeholder": "Select tag",
+        "others": "Others",
+        "popular": "Popular"
+      },
+      "afterCare": {
+        "label": "After Care*",
+        "placeholder": "Select after care"
+      },
+      "preCare": {
+        "label": "Pre Care*",
+        "placeholder": "Select pre care"
+      }
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "create": "Create"
+    },
+    "notifications": {
+      "success": "Service group created successfully",
+      "failed": "Failed to create service group",
+      "fillAllFields": "Please fill in all fields"
+    }
+  },
+  "update": {
+    "title": "Update Service Group",
+    "heading": "Update Service Group",
+    "fields": {
+      "name": {
+        "label": "Service group name*",
+        "placeholder": "Enter service group name"
+      },
+      "consentForm": {
+        "label": "Consent Form*"
+      },
+      "visibility": {
+        "label": "Visibility*",
+        "public": "Public",
+        "private": "Private"
+      },
+      "tag": {
+        "label": "Tag*",
+        "placeholder": "Select tag",
+        "others": "Others",
+        "popular": "Popular"
+      },
+      "afterCare": {
+        "label": "After Care*",
+        "placeholder": "Select after care"
+      },
+      "preCare": {
+        "label": "Pre Care*",
+        "placeholder": "Select pre care"
+      }
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "update": "Update"
+    },
+    "notifications": {
+      "success": "Service group updated successfully",
+      "failed": "Failed to update service group",
+      "fillAllFields": "Please fill in all fields"
+    }
+  }
+}
+

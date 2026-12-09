@@ -1,0 +1,16 @@
+# Increase timeout for Excel export
+<IfModule mod_php.c>
+    php_value max_execution_time 300
+    php_value max_input_time 300
+    php_value memory_limit 512M
+</IfModule>
+
+# For PHP-FPM
+<IfModule mod_fastcgi.c>
+    FastCgiConfig -idle-timeout 300
+</IfModule>
+
+# For Apache
+<IfModule mod_headers.c>
+    Header set X-Timeout "300"
+</IfModule>

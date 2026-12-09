@@ -1,0 +1,103 @@
+{
+  "title": "Nhóm dịch vụ",
+  "searchPlaceholder": "Tìm kiếm nhóm dịch vụ...",
+  "filters": {
+    "tag": {
+      "all": "Tất cả",
+      "others": "Khác",
+      "popular": "Phổ biến"
+    },
+    "visibility": {
+      "public": "Công khai",
+      "private": "Riêng tư",
+      "clear": "Xóa"
+    }
+  },
+  "breadcrumbs": {
+    "edit": "Chỉnh sửa nhóm dịch vụ",
+    "create": "Tạo nhóm dịch vụ",
+    "list": "Nhóm dịch vụ"
+  },
+  "create": {
+    "title": "Tạo nhóm dịch vụ",
+    "heading": "Tạo nhóm dịch vụ",
+    "fields": {
+      "name": {
+        "label": "Tên nhóm dịch vụ*",
+        "placeholder": "Nhập tên nhóm dịch vụ"
+      },
+      "consentForm": {
+        "label": "Điều khoản trước khi làm dịch vụ*"
+      },
+      "visibility": {
+        "label": "Hiển thị*",
+        "public": "Công khai",
+        "private": "Riêng tư"
+      },
+      "tag": {
+        "label": "Nhãn*",
+        "placeholder": "Chọn nhãn",
+        "others": "Khác",
+        "popular": "Phổ biến"
+      },
+      "afterCare": {
+        "label": "Hướng dẫn chăm sóc sau khi làm dịch vụ*",
+        "placeholder": "Chọn biểu mẫu hướng dẫn"
+      },
+      "preCare": {
+        "label": "Hướng dẫn trước khi làm dịch vụ*",
+        "placeholder": "Chọn biểu mẫu hướng dẫn"
+      }
+    },
+    "actions": {
+      "cancel": "Hủy",
+      "create": "Tạo"
+    },
+    "notifications": {
+      "success": "Tạo nhóm dịch vụ thành công",
+      "failed": "Tạo nhóm dịch vụ thất bại",
+      "fillAllFields": "Vui lòng điền đầy đủ thông tin"
+    }
+  },
+  "update": {
+    "title": "Cập nhật nhóm dịch vụ",
+    "heading": "Cập nhật nhóm dịch vụ",
+    "fields": {
+      "name": {
+        "label": "Tên nhóm dịch vụ*",
+        "placeholder": "Nhập tên nhóm dịch vụ"
+      },
+      "consentForm": {
+        "label": "Điều khoản trước khi làm dịch vụ*"
+      },
+      "visibility": {
+        "label": "Hiển thị*",
+        "public": "Công khai",
+        "private": "Riêng tư"
+      },
+      "tag": {
+        "label": "Nhãn*",
+        "placeholder": "Chọn nhãn",
+        "others": "Khác",
+        "popular": "Phổ biến"
+      },
+      "afterCare": {
+        "label": "Hướng dẫn chăm sóc sau khi làm dịch vụ*",
+        "placeholder": "Chọn biểu mẫu hướng dẫn"
+      },
+      "preCare": {
+        "label": "Hướng dẫn trước khi làm dịch vụ*",
+        "placeholder": "Chọn biểu mẫu hướng dẫn"
+      }
+    },
+    "actions": {
+      "cancel": "Hủy",
+      "update": "Cập nhật"
+    },
+    "notifications": {
+      "success": "Cập nhật nhóm dịch vụ thành công",
+      "failed": "Cập nhật nhóm dịch vụ thất bại",
+      "fillAllFields": "Vui lòng điền đầy đủ các trường"
+    }
+  }
+}

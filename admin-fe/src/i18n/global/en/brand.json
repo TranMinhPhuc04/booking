@@ -1,0 +1,45 @@
+﻿{
+  "card": {
+    "locations": "Locations ({{count}})"
+  },
+  "breadcrumbs": {
+    "list": "Brands",
+    "detail": "Brand Details",
+    "edit": "Edit Brand"
+  },
+  "detail": {
+    "title": "Brand Details",
+    "empty": "No information available",
+    "status": {
+      "uploading": "Uploading..."
+    },
+    "notifications": {
+      "fetchFailed": "Failed to fetch brand details",
+      "uploadFailed": "Failed to upload image",
+      "updateSuccess": "Brand updated successfully",
+      "updateFailed": "Failed to update brand"
+    },
+    "fields": {
+      "name": "Brand Name*",
+      "phone": "Phone Number",
+      "email": "Email",
+      "website": "Website",
+      "address": "Address",
+      "currency": "Currency",
+      "description": "Description"
+    },
+    "placeholders": {
+      "name": "Enter brand name",
+      "phone": "Enter phone number",
+      "email": "Enter email address",
+      "website": "Enter website URL",
+      "address": "Enter address",
+      "description": "Enter description"
+    },
+    "validation": {
+      "nameRequired": "Brand name is required",
+      "emailInvalid": "Email is invalid",
+      "phoneInvalid": "Phone number can only contain numbers, spaces, and parentheses"
+    }
+  }
+}

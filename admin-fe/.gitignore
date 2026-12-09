@@ -1,0 +1,21 @@
+# Local
+.DS_Store
+*.local
+*.log*
+
+# Dist
+node_modules
+dist/
+.cursor
+.env 
+
+pnpm-lock.yaml
+
+# IDE
+!.vscode/extensions.json
+.idea
+
+deploy-staging.sh
+deploy-prod.sh
+
+package-lock.json

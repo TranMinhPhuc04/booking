@@ -1,0 +1,134 @@
+﻿{
+  "title": "Quản lý địa điểm",
+  "errorModal": {
+    "title": "Không thể chỉnh sửa địa điểm",
+    "content": "Không thể chỉnh sửa địa điểm vì đang có lịch đặt!",
+    "close": "Đồng ý"
+  },
+  "notifications": {
+    "unexpected": "Đã xảy ra lỗi không xác định!"
+  },
+  "empty": "Không tìm thấy địa điểm nào",
+  "delete": {
+    "confirm": "Bạn có chắc muốn xóa địa điểm này không?",
+    "action": "Xóa",
+    "cancel": "Hủy"
+  },
+  "tabs": {
+    "brand": "Thương hiệu",
+    "locations": "Địa điểm"
+  },
+  "breadcrumbs": {
+    "list": "Địa điểm",
+    "create": "Tạo địa điểm",
+    "detail": "Chi tiết địa điểm"
+  },
+  "common": {
+    "fields": {
+      "name": "Tên địa điểm",
+      "address": {
+        "street": "Đường",
+        "city": "Thành phố",
+        "state": "Bang/Tỉnh",
+        "postal_code": "Mã bưu chính",
+        "country": "Quốc gia"
+      },
+      "contact": {
+        "phone_number": "Số điện thoại",
+        "email": "Email"
+      }
+    },
+    "status": {
+      "label": "Trạng thái {{day}}",
+      "on": "Bật",
+      "off": "Tắt"
+    },
+    "time": {
+      "from": "Từ",
+      "to": "Đến",
+      "start": "Giờ bắt đầu",
+      "end": "Giờ kết thúc"
+    },
+    "days": {
+      "monday": "Thứ hai",
+      "tuesday": "Thứ ba",
+      "wednesday": "Thứ tư",
+      "thursday": "Thứ năm",
+      "friday": "Thứ sáu",
+      "saturday": "Thứ bảy",
+      "sunday": "Chủ nhật"
+    }
+  },
+  "create": {
+    "title": "Tạo địa điểm",
+    "heading": "Tạo địa điểm",
+    "sections": {
+      "general": "Thông tin chung*",
+      "address": "Địa chỉ*",
+      "contact": "Liên hệ*",
+      "business": "Giờ hoạt động"
+    },
+    "actions": {
+      "cancel": "Hủy",
+      "submit": "Tạo địa điểm"
+    }
+  },
+  "placeholders": {
+    "name": "Nhập tên địa điểm",
+    "address": {
+      "street": "Nhập địa chỉ đường",
+      "city": "Nhập thành phố",
+      "state": "Nhập bang/tỉnh",
+      "postal_code": "Nhập mã bưu chính",
+      "country": "Nhập quốc gia"
+    },
+    "contact": {
+      "phone_number": "Nhập số điện thoại",
+      "email": "Nhập địa chỉ email"
+    },
+    "time": {
+      "start": "Chọn giờ bắt đầu",
+      "end": "Chọn giờ kết thúc"
+    },
+    "status": "Chọn trạng thái",
+    "search": "Tìm kiếm theo tên"
+  },
+  "detail": {
+    "title": "Chi tiết địa điểm",
+    "heading": "Chi tiết địa điểm",
+    "sections": {
+      "general": "Thông tin chung",
+      "address": "Địa chỉ",
+      "contact": "Liên hệ",
+      "business": "Giờ hoạt động"
+    },
+    "actions": {
+      "back": "Quay lại",
+      "edit": "Chỉnh sửa",
+      "cancel": "Hủy",
+      "save": "Lưu thay đổi"
+    }
+  },
+  "validation": {
+    "nameRequired": "Vui lòng nhập tên địa điểm",
+    "address": {
+      "streetRequired": "Vui lòng nhập đường",
+      "cityRequired": "Vui lòng nhập thành phố",
+      "stateRequired": "Vui lòng nhập bang/tỉnh",
+      "postalCodeRequired": "Vui lòng nhập mã bưu chính",
+      "countryRequired": "Vui lòng nhập quốc gia"
+    },
+    "contact": {
+      "phoneRequired": "Vui lòng nhập số điện thoại",
+      "emailRequired": "Vui lòng nhập email",
+      "emailInvalid": "Email không hợp lệ"
+    },
+    "businessHours": {
+      "statusRequired": "Vui lòng chọn trạng thái {{day}}",
+      "statusInvalid": "Trạng thái {{day}} phải là \"on\" hoặc \"off\"",
+      "hoursRequired": "Vui lòng nhập giờ cho {{day}}",
+      "hoursFormat": "Giờ {{day}} phải theo định dạng \"hh:mm AM/PM - hh:mm AM/PM\"",
+      "endAfterStart": "Giờ kết thúc {{day}} phải sau giờ bắt đầu"
+    }
+  }
+}

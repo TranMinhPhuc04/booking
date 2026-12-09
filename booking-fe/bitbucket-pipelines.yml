@@ -1,0 +1,62 @@
+image: node:18
+
+options:
+  size: 2x
+
+definitions:
+  caches:
+    pnpm: ~/.pnpm-store
+    docker-layer-cache: /var/lib/docker
+
+pipelines:
+  pull-requests:
+    "**":
+      - step:
+          name: Code Quality Check (PR)
+          caches:
+            - pnpm
+          script:
+            - corepack enable
+            - pnpm install --frozen-lockfile
+            - pnpm run prettier:fix
+            - pnpm run check:all
+            - pnpm run build
+
+  branches:
+    main:
+      - step:
+          name: Code Quality Check (main)
+          caches:
+            - pnpm
+          script:
+            - corepack enable
+            - pnpm install --frozen-lockfile
+            - pnpm run prettier:fix
+            - pnpm run check:all
+            - pnpm run build
+
+      - step:
+          name: Deploy to Staging (main)
+          services:
+            - docker
+          caches:
+            - docker-layer-cache
+          script:
+            # Đăng nhập Docker Hub
+            - echo "$DOCKERHUB_PASSWORD" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+            
+            # Build image với tag :latest (hoặc tag commit)
+            - docker build -t eyedesign/eds:booking-fe .
+            
+            # Push image
+            - docker push eyedesign/eds:booking-fe
+            
+            # SSH vào server, kéo image + chạy container
+            - pipe: atlassian/ssh-run:0.4.1
+              variables:
+                SSH_USER: 'root'
+                SERVER: '88.222.212.64'
+                COMMAND: >
+                  cd EDS/dev &&
+                  docker pull eyedesign/eds:booking-fe &&
+                  docker compose up -d

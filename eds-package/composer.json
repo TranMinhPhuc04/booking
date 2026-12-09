@@ -1,0 +1,58 @@
+{
+    "name": "eds/eds-package",
+    "description": "Tenant and Connect MicroService",
+    "keywords": [
+        "eds",
+        "eds-package"
+    ],
+    "homepage": "https://github.com/eds/eds-package",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Steve",
+            "email": "steve@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "laravel/cashier": "*",
+        "laravel/framework": "^11.31",
+        "spatie/laravel-multitenancy": "^4.0",
+        "stripe/stripe-php": "^16.6",
+        "tymon/jwt-auth": "2.x-dev"
+    },
+      "require-dev": {
+        "phpunit/phpunit": "^9.0"
+      },
+    "autoload": {
+        "psr-4": {
+            "Eds\\EdsPackage\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Eds\\EdsPackage\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage"
+
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Eds\\EdsPackage\\EdsPackageServiceProvider"
+            ],
+            "aliases": {
+                "EdsPackage": "Eds\\EdsPackage\\EdsPackageFacade"
+            }
+        }
+    },
+    "minimum-stability": "dev"
+}

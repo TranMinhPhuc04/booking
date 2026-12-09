@@ -1,0 +1,45 @@
+﻿{
+  "card": {
+    "locations": "Địa điểm ({{count}})"
+  },
+  "breadcrumbs": {
+    "list": "Thương hiệu",
+    "detail": "Chi tiết thương hiệu",
+    "edit": "Chỉnh sửa thương hiệu"
+  },
+  "detail": {
+    "title": "Chi tiết thương hiệu",
+    "empty": "Không có thông tin",
+    "status": {
+      "uploading": "Đang tải lên..."
+    },
+    "notifications": {
+      "fetchFailed": "Không thể lấy thông tin thương hiệu",
+      "uploadFailed": "Không thể tải ảnh lên",
+      "updateSuccess": "Cập nhật thương hiệu thành công",
+      "updateFailed": "Cập nhật thương hiệu thất bại"
+    },
+    "fields": {
+      "name": "Tên thương hiệu*",
+      "phone": "Số điện thoại",
+      "email": "Email",
+      "website": "Website",
+      "address": "Địa chỉ",
+      "currency": "Đơn vị tiền tệ",
+      "description": "Mô tả"
+    },
+    "placeholders": {
+      "name": "Nhập tên thương hiệu",
+      "phone": "Nhập số điện thoại",
+      "email": "Nhập địa chỉ email",
+      "website": "Nhập URL website",
+      "address": "Nhập địa chỉ",
+      "description": "Nhập mô tả"
+    },
+    "validation": {
+      "nameRequired": "Vui lòng nhập tên thương hiệu",
+      "emailInvalid": "Email không hợp lệ",
+      "phoneInvalid": "Số điện thoại chỉ được chứa số, khoảng trắng và dấu ngoặc"
+    }
+  }
+}

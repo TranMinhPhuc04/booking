@@ -1,0 +1,48 @@
+{
+  "common": {
+    "title": "KPI Dashboard",
+    "module": "Sale Management",
+    "days": "{{count}} ngày",
+    "inDays": "trong {{count}} ngày",
+    "vsDays": "so với {{count}} ngày",
+    "calendar": "Lịch",
+    "calendarDialog": "Chọn khoảng ngày",
+    "current": "Hiện tại",
+    "allTime": "Toàn thời gian"
+  },
+  "tab": {
+    "kpiDashboard": "Báo cáo doanh thu",
+    "saleManagement": "Quản lý Sale",
+    "businessAnalytics": "Phân tích kinh doanh"
+  },
+  "salonPerformance": {
+    "title": "HIỆU SUẤT CỬA HÀNG",
+    "revenue": "Doanh thu",
+    "projectedRevenue": "Doanh thu dự kiến",
+    "bookedRevenue": "Doanh thu đạt được",
+    "treatmentStatus": "Trạng thái dịch vụ",
+    "badges": {
+      "confirmed": "Đã xác nhận",
+      "done": "Hoàn thành",
+      "cancel": "Hủy"
+    },
+    "cancelledBookings": "Lịch hẹn bị hủy",
+    "cancelledBookingsDescription": "Tổng số lịch bị hủy",
+    "cancelledValue": "Giá trị bị hủy",
+    "cancelledValueDescription": "Tiền bị hủy"
+  },
+  "salesPerformance": {
+    "title": "HIỆU SUẤT BÁN HÀNG",
+    "openBookingsNumber": "Số lịch hẹn mở",
+    "openBookingsValue": "Giá trị lịch hẹn mở",
+    "depositCollected": "Tiền cọc đã thu",
+    "depositCollectedDescription": "Tổng tiền đã nhận",
+    "balanceDue": "Số tiền còn lại",
+    "balanceDueDescription": "Tiền chưa thu"
+  },
+  "others": {
+    "title": "KHÁC",
+    "unscheduledBookingsValue": "Giá trị lịch chưa đặt ngày",
+    "totalUnscheduledBookings": "Tổng lịch chưa đặt ngày"
+  }
+}

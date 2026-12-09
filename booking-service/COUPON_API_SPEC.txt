@@ -1,0 +1,131 @@
+COUPON API SPECIFICATION
+========================
+
+1. TẠO COUPON (Tự động khi edit service)
+----------------------------------------
+Endpoint: PUT /api/service-bookings/{id}/edit
+Method: PUT
+Payload:
+{
+  "price": 600,
+  "therapist_id": "uuid",
+  "service_id": "uuid", 
+  "updated_by": "admin"
+}
+
+Response:
+{
+  "message": "Service booking updated successfully",
+  "service_booking": { ... },
+  "booking_balance": 0,
+  "booking_change_value": -400,
+  "coupon": {
+    "coupon_code": "COUPON-ABC123-XYZ9",
+    "amount": 400,
+    "customer_phone": "0123456789",
+    "customer_email": "customer@email.com",
+    "customer_name": "John Doe",
+    "expired_at": "2025-07-15 10:30:00",
+    "reason": "Service price increased from 200 to 600. Customer owes 400."
+  }
+}
+
+2. LẤY COUPONS THEO SỐ ĐIỆN THOẠI
+---------------------------------
+Endpoint: GET /api/coupons/by-phone?phone=0123456789
+Method: GET
+Payload: Không có
+
+Response:
+{
+  "success": true,
+  "coupons": [
+    {
+      "id": "coupon-uuid",
+      "coupon_code": "COUPON-ABC123-XYZ9",
+      "amount": 400,
+      "customer_name": "John Doe",
+      "expired_at": "2025-07-15 10:30:00",
+      "reason": "Service price increased...",
+      "is_available": true
+    }
+  ],
+  "total_amount": 400
+}
+
+3. LẤY TẤT CẢ COUPONS (Đã dùng + Chưa dùng)
+-------------------------------------------
+Endpoint: GET /api/coupons/all-by-phone?phone=0123456789
+Method: GET
+Payload: Không có
+
+Response:
+{
+  "success": true,
+  "all_coupons": [ ... ],
+  "available_coupons": [ ... ],
+  "used_coupons": [ ... ],
+  "total_available_amount": 400,
+  "total_used_amount": 200
+}
+
+4. ÁP DỤNG COUPON
+-----------------
+Endpoint: POST /api/coupons/apply
+Method: POST
+Payload:
+{
+  "coupon_code": "COUPON-ABC123-XYZ9",
+  "booking_id": "booking-uuid"
+}
+
+Response:
+{
+  "success": true,
+  "message": "Coupon đã được áp dụng thành công",
+  "coupon": {
+    "coupon_code": "COUPON-ABC123-XYZ9",
+    "amount": 400,
+    "applied_at": "2025-01-15 10:30:00"
+  },
+  "booking": {
+    "id": "booking-uuid",
+    "old_balance": 500,
+    "new_balance": 100,
+    "amount_deducted": 400
+  }
+}
+
+5. CHI TIẾT COUPON
+------------------
+Endpoint: GET /api/coupons/{couponCode}
+Method: GET
+Payload: Không có
+
+Response:
+{
+  "success": true,
+  "coupon": {
+    "id": "coupon-uuid",
+    "coupon_code": "COUPON-ABC123-XYZ9",
+    "amount": 400,
+    "customer_name": "John Doe",
+    "customer_phone": "0123456789",
+    "customer_email": "customer@email.com",
+    "reason": "Service price increased...",
+    "status": "active",
+    "expired_at": "2025-07-15 10:30:00",
+    "used_at": null,
+    "is_available": true,
+    "is_used": false
+  }
+}
+
+QUY TẮC:
+--------
+- Coupon không có hạn sử dụng (không check expired)
+- Chỉ check đã sử dụng hay chưa
+- Quản lý qua số điện thoại
+- Tự động tạo khi booking_change_value < 0
+- Format mã: COUPON-{BOOKING_CODE}-{RANDOM}
+- Trừ tiền còn lại khi apply coupon

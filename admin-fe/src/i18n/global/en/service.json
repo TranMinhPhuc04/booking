@@ -1,0 +1,194 @@
+{
+  "title": "Services Management",
+  "searchPlaceholder": "Search services...",
+  "tabs": {
+    "services": "Services",
+    "groups": "Service Groups"
+  },
+  "breadcrumbs": {
+    "list": "Services",
+    "groups": "Service Groups",
+    "create": "Create Service",
+    "detail": "Service Detail",
+    "edit": "Edit Service"
+  },
+  "filters": {
+    "tag": {
+      "all": "All",
+      "popular": "Popular",
+      "discount": "Discount",
+      "hot": "Hot",
+      "new": "New",
+      "private": "Private",
+      "public": "Public",
+      "clear": "Clear"
+    },
+    "group": {
+      "all": "All Groups"
+    },
+    "serviceType": {
+      "label": "Service Type:",
+      "all": "All Types",
+      "treatment": "Treatment",
+      "touchUp": "Touch-up"
+    }
+  },
+  "empty": {
+    "title": "No services found",
+    "hint": "Try adjusting your search or filter to find what you're looking for."
+  },
+  "notifications": {
+    "createdSuccess": "Created service successfully",
+    "createdFailed": "Create service failed",
+    "unexpected": "An unexpected error occurred!"
+  },
+  "create": {
+    "title": "Create Service",
+    "heading": "Create Service",
+    "sections": {
+      "basic": "Basic Information",
+      "description": "Description",
+      "pricing": "Pricing & Duration",
+      "settings": "Service Settings"
+    },
+    "fields": {
+      "name": { "label": "Service Name*", "placeholder": "Enter service name" },
+      "group": { "label": "Service group*", "placeholder": "Select service group" },
+      "type": { "label": "Service Type*", "placeholder": "Select service type" },
+      "complementary": { "label": "Complementary service", "enable": "Enable complementary service" },
+      "price": { "label": "Price", "placeholder": "Enter price" },
+      "deposit": { "label": "Deposit", "placeholder": "Enter deposit" },
+      "duration": { "label": "Duration*", "placeholder": "Enter minutes", "hint": "Enter time service in minutes" },
+      "visibility": { "label": "Type of service*", "public": "Public", "private": "Private" },
+      "touchUp": { "label": "Touch up", "afterDays": "Touch up after (days)" },
+      "status": { "label": "Status", "placeholder": "Select status", "active": "Active", "inactive": "Inactive" },
+      "tags": { "label": "Tags*", "placeholder": "Choose tags" }
+    },
+    "serviceType": { "treatment": "Treatment", "touchUp": "Touch-up" },
+    "actions": { "cancel": "Cancel", "create": "Create Service" }
+  },
+  "update": {
+    "title": "Update Service",
+    "heading": "Update Service",
+    "sections": {
+      "basic": "Basic Information",
+      "description": "Description",
+      "pricing": "Pricing & Duration",
+      "settings": "Service Settings"
+    },
+    "fields": {
+      "name": { "label": "Service Name*", "placeholder": "Enter service name" },
+      "group": { "label": "Service group*", "placeholder": "Select service group" },
+      "type": { "label": "Service Type*", "placeholder": "Select service type" },
+      "complementary": { "label": "Complementary service", "enable": "Enable complementary service" },
+      "price": { "label": "Price*", "placeholder": "Enter price" },
+      "deposit": { "label": "Deposit*", "placeholder": "Enter deposit" },
+      "duration": { "label": "Duration*", "placeholder": "Enter minutes", "hint": "Enter time service in minutes" },
+      "visibility": { "label": "Type of service*", "public": "Public", "private": "Private" },
+      "touchUp": { "label": "Touch up", "afterDays": "Touch up after (days)" },
+      "status": { "label": "Status", "placeholder": "Select status", "active": "Active", "inactive": "Inactive" },
+      "tags": { "label": "Tags*", "placeholder": "Choose tags" }
+    },
+    "serviceType": { "treatment": "Treatment", "touchUp": "Touch-up" },
+    "actions": { "cancel": "Cancel", "update": "Update Service" }
+  },
+  "detail": {
+    "title": "Detail Services",
+    "heading": "Service Details",
+    "sections": {
+      "basic": "Basic Information",
+      "description": "Description",
+      "pricing": "Pricing & Duration",
+      "settings": "Service Settings"
+    },
+    "actions": { "back": "Back", "edit": "Edit Service" },
+    "fields": {
+      "name": "Service Name",
+      "group": "Service group",
+      "type": "Service Type",
+      "complementary": "Complementary service",
+      "enableComplementary": "Enable complementary service",
+      "visibility": "Type of service",
+      "public": "Public",
+      "private": "Private",
+      "touchUp": "Touch up",
+      "touchUpAfter": "Touch up after (days)",
+      "price": "Price",
+      "deposit": "Deposit",
+      "duration": "Duration",
+      "durationHint": "Enter time service in minutes",
+      "status": "Status",
+      "tags": "Tags"
+    },
+    "serviceType": { "treatment": "Treatment", "touchUp": "Touch-up" },
+    "status": { "active": "Active", "inactive": "Inactive" }
+  },
+  "edit": {
+    "title": "Edit Service Booking",
+    "sections": {
+      "customer": "Customer",
+      "changeService": "Change service",
+      "currentService": "Current Service Details",
+      "serviceAfterUpdate": "Service after update"
+    },
+    "customer": {
+      "name": "Customer name",
+      "phone": "Phone number",
+      "email": "Email",
+      "note": "Booking note"
+    },
+    "fields": {
+      "discountAmount": "Discount Amount($)",
+      "currentDeposit": "Current Deposit Amount($)",
+      "addMoreDeposit": "Add More Deposit Amount($)",
+      "searchService": "Search service you want to change"
+    },
+    "actions": {
+      "updateBooking": "Update Booking",
+      "cancel": "Cancel",
+      "saveChanges": "Save changes",
+      "done": "Done",
+      "editService": "Edit service"
+    }
+  },
+  "validation": {
+    "name": {
+      "required": "Service name is required",
+      "minLength": "Name must be at least 3 characters"
+    },
+    "group": {
+      "required": "Service group is required"
+    },
+    "type": {
+      "required": "Service type is required",
+      "invalid": "Service type must be either treatment or touch-up"
+    },
+    "duration": {
+      "typeError": "Duration must be a number",
+      "required": "Duration is required",
+      "min": "Duration must be greater than 0"
+    },
+    "deposit": {
+      "typeError": "Deposit must be a number",
+      "required": "Deposit is required",
+      "min": "Deposit must be greater than or equal to 0"
+    },
+    "price": {
+      "typeError": "Price must be a number",
+      "required": "Price is required",
+      "min": "Price must be greater than or equal to 0"
+    },
+    "visibility": {
+      "required": "Type of service is required"
+    },
+    "tag": {
+      "required": "Tag is required",
+      "min": "At least one tag must be selected"
+    },
+    "touchUpDate": {
+      "typeError": "Must be a number",
+      "min": "Must be greater than or equal to 0",
+      "max": "Must be less than or equal to 99"
+    }
+  }
+}

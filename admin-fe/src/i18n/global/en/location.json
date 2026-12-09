@@ -1,0 +1,134 @@
+﻿{
+  "title": "Location Management",
+  "errorModal": {
+    "title": "Cannot modify location",
+    "content": "Cannot modify location because it has bookings!",
+    "close": "OK"
+  },
+  "notifications": {
+    "unexpected": "An unexpected error occurred!"
+  },
+  "empty": "No locations found",
+  "delete": {
+    "confirm": "Are you sure you want to delete this location?",
+    "action": "Delete",
+    "cancel": "Cancel"
+  },
+  "tabs": {
+    "brand": "Brand",
+    "locations": "Locations"
+  },
+  "breadcrumbs": {
+    "list": "Locations",
+    "create": "Create Location",
+    "detail": "Location Details"
+  },
+  "common": {
+    "fields": {
+      "name": "Location Name",
+      "address": {
+        "street": "Street",
+        "city": "City",
+        "state": "State",
+        "postal_code": "Postal Code",
+        "country": "Country"
+      },
+      "contact": {
+        "phone_number": "Phone Number",
+        "email": "Email"
+      }
+    },
+    "status": {
+      "label": "{{day}} Status",
+      "on": "On",
+      "off": "Off"
+    },
+    "time": {
+      "from": "From",
+      "to": "To",
+      "start": "Start Time",
+      "end": "End Time"
+    },
+    "days": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    }
+  },
+  "create": {
+    "title": "Create Location",
+    "heading": "Create Location",
+    "sections": {
+      "general": "General Information*",
+      "address": "Address*",
+      "contact": "Contact*",
+      "business": "Business Hours"
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "submit": "Create Location"
+    }
+  },
+  "placeholders": {
+    "name": "Enter location name",
+    "search": "Search by name",
+    "address": {
+      "street": "Enter street address",
+      "city": "Enter city",
+      "state": "Enter state/province",
+      "postal_code": "Enter postal code",
+      "country": "Enter country"
+    },
+    "contact": {
+      "phone_number": "Enter phone number",
+      "email": "Enter email address"
+    },
+    "time": {
+      "start": "Select start time",
+      "end": "Select end time"
+    },
+    "status": "Select status"
+  },
+  "detail": {
+    "title": "Location Details",
+    "heading": "Location Details",
+    "sections": {
+      "general": "General Information",
+      "address": "Address",
+      "contact": "Contact",
+      "business": "Business Hours"
+    },
+    "actions": {
+      "back": "Back",
+      "edit": "Edit",
+      "cancel": "Cancel",
+      "save": "Save Changes"
+    }
+  },
+  "validation": {
+    "nameRequired": "Name is required",
+    "address": {
+      "streetRequired": "Street is required",
+      "cityRequired": "City is required",
+      "stateRequired": "State is required",
+      "postalCodeRequired": "Postal Code is required",
+      "countryRequired": "Country is required"
+    },
+    "contact": {
+      "phoneRequired": "Phone number is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Invalid email"
+    },
+    "businessHours": {
+      "statusRequired": "{{day}} status is required",
+      "statusInvalid": "{{day}} status must be either \"on\" or \"off\"",
+      "hoursRequired": "{{day}} hours is required",
+      "hoursFormat": "{{day}} hours must be in the format \"hh:mm AM/PM - hh:mm AM/PM\"",
+      "endAfterStart": "{{day}} end time must be after start time"
+    }
+  }
+}

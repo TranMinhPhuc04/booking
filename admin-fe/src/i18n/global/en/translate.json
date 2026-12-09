@@ -1,0 +1,150 @@
+﻿{
+  "tools": "Tools",
+  "changePassword": {
+    "title": "Change Password",
+    "oldPassword": "Old Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "oldPasswordPlaceholder": "Enter your old password",
+    "newPasswordPlaceholder": "Enter your new password",
+    "confirmPasswordPlaceholder": "Confirm your new password",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "successMessage": "Password changed successfully.",
+    "errorMessage": "Failed to change password. Please try again.",
+    "validation": {
+      "oldPasswordRequired": "Old password is required",
+      "newPasswordRequired": "New password is required",
+      "confirmPasswordRequired": "Confirm password is required",
+      "minLength": "Password must be at least 8 characters",
+      "passwordsMustMatch": "Passwords must match"
+    },
+    "errors": {
+      "default": "Failed to change password. Please try again.",
+      "badRequest": "Invalid request. Please check your input.",
+      "new_password_same_as_old": "New password cannot be the same as old password.",
+      "invalid_old_password": "Old password is incorrect.",
+      "old_password_incorrect": "Old password is incorrect.",
+      "unauthorized": "Session expired. Please login again.",
+      "serverError": "Server error. Please try again later."
+    }
+  },
+  "common": {
+    "actions": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "status": {
+      "loading": "Loading..."
+    }
+  },
+  "header": {
+    "nav": {
+      "calendar": "Calendar",
+      "booking-id": "Booking ID",
+      "tools": "Tools"
+    },
+    "menu-tools": {
+      "storeAndService": {
+        "title": "Store & Service",
+        "businessSetup": {
+          "label": "Business setup",
+          "description": "Branches or physical locations of your business."
+        },
+        "services": {
+          "label": "Services",
+          "description": "List and manage the services offered."
+        },
+        "therapist": {
+          "label": "Therapist",
+          "description": "Staff who provide treatments and services."
+        },
+        "roster": {
+          "label": "Roster",
+          "description": "Staff working schedule and shifts."
+        }
+      },
+      "revenueAndTransaction": {
+        "title": "Revenue & Transaction",
+        "revenue": {
+          "label": "Revenue",
+          "description": "Branches or physical locations of your business."
+        },
+        "transaction": {
+          "label": "Transaction management",
+          "description": "Records of customer purchases."
+        },
+        "payment": {
+          "label": "Payment",
+          "description": "Payment methods and processing."
+        }
+      },
+      "staffAndAccessControl": {
+        "title": "Staff & Access Control",
+        "roleAccess": {
+          "label": "Role Access",
+          "description": "Define staff roles and permissions."
+        },
+        "salesTeams": {
+          "label": "Sales Teams",
+          "description": "Manage sales staff and groups."
+        },
+        "chatTools": {
+          "label": "Chat Tools",
+          "description": "Chat, manage, and support your team."
+        }
+      },
+      "customerAndRelationship": {
+        "title": "Customer & Relationship",
+        "customer": {
+          "label": "Customer",
+          "description": "Database of all your clients."
+        },
+        "loyalty": {
+          "label": "Loyalty",
+          "description": "Rewards or membership program."
+        },
+        "consentForm": {
+          "label": "Consent form",
+          "description": "Signed forms for treatment approval."
+        },
+        "instructions": {
+          "label": "Instructions",
+          "description": "Standard precare and aftercare instructions."
+        },
+        "messageTemplate": {
+          "label": "Message Template",
+          "description": "Predefined SMS/Email templates."
+        }
+      },
+      "marketingAndCommunication": {
+        "title": "Marketing & Communication",
+        "promotion": {
+          "label": "Promotion",
+          "description": "Discounts and marketing campaigns."
+        },
+        "brand": {
+          "label": "Brand",
+          "description": "Manage brand identity and materials."
+        }
+      },
+      "legalAndPolicy": {
+        "title": "Legal & Policy",
+        "privacyAndTerms": {
+          "label": "Privacy & Terms",
+          "description": "Legal agreements and policies."
+        }
+      }
+    },
+    "avatar": {
+      "profile": "Profile",
+      "changePassword": "Change password",
+      "workspaces": "Workspaces",
+      "personalSettings": "Personal settings",
+      "helpAndSupport": "Help and support",
+      "logout": "Logout"
+    }
+  }
+}

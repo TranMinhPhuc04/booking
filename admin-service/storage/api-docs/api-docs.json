@@ -1,0 +1,783 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Therapist  Service API",
+        "description": "API documentation for the Therapist  Service.",
+        "version": "1.0.0"
+    },
+    "paths": {
+        "/api/locations": {
+            "get": {
+                "tags": [
+                    "Locations"
+                ],
+                "summary": "Get all locations",
+                "operationId": "4a95f25c1e13530115fd3fd6961b92de",
+                "responses": {
+                    "200": {
+                        "description": "List of all locations",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Location"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Locations"
+                ],
+                "summary": "Create a new location",
+                "operationId": "2e940d1dad83fe7c7fb5a308a7f6d84a",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Location"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Location created",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Location"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/locations/{id}": {
+            "get": {
+                "tags": [
+                    "Locations"
+                ],
+                "summary": "Get location by ID",
+                "operationId": "5ac0324577506ee36225fdb6a881506c",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Location details",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Location"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Location not found"
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Locations"
+                ],
+                "summary": "Update location",
+                "operationId": "42f75cf2951683141c55565f6c6e10ea",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Location"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Location updated",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Location"
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Locations"
+                ],
+                "summary": "Delete location",
+                "operationId": "32274c410d9a158665aabbb58f7830ad",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Location deleted",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Location deleted successfully"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/therapists": {
+            "get": {
+                "tags": [
+                    "Therapists"
+                ],
+                "summary": "Get all therapists",
+                "operationId": "f24fe4900be3ead65862bbd04de1a19d",
+                "responses": {
+                    "200": {
+                        "description": "List of all therapists",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "#/components/schemas/Therapist"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "post": {
+                "tags": [
+                    "Therapists"
+                ],
+                "summary": "Create a new therapist",
+                "operationId": "ea108784c53c8726e051e6987cb2a3cd",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Therapist"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Therapist created",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Therapist"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/therapists/{id}": {
+            "get": {
+                "tags": [
+                    "Therapists"
+                ],
+                "summary": "Get therapist by ID",
+                "operationId": "a804a065afd034f6e9dd49847d1a8f15",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Therapist details",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Therapist"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Therapist not found"
+                    }
+                }
+            },
+            "put": {
+                "tags": [
+                    "Therapists"
+                ],
+                "summary": "Update therapist details",
+                "operationId": "ac0533120a949301e5d07488250a10f5",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "skills",
+                                    "years_of_experience",
+                                    "certification_details",
+                                    "assigned_location_id",
+                                    "status"
+                                ],
+                                "properties": {
+                                    "skills": {
+                                        "description": "Skills of the therapist",
+                                        "type": "array",
+                                        "items": {
+                                            "type": "string"
+                                        },
+                                        "example": [
+                                            "Cognitive Behavioral Therapy",
+                                            "Family Therapy"
+                                        ]
+                                    },
+                                    "years_of_experience": {
+                                        "description": "Years of experience",
+                                        "type": "integer",
+                                        "example": 5
+                                    },
+                                    "certification_details": {
+                                        "description": "Certification details",
+                                        "type": "string",
+                                        "example": "Licensed Clinical Social Worker"
+                                    },
+                                    "assigned_location_id": {
+                                        "description": "Location where the therapist works",
+                                        "type": "string",
+                                        "example": "c7911f58-0af1-46dc-9ce1-66a28a434250"
+                                    },
+                                    "status": {
+                                        "description": "Status of the therapist",
+                                        "type": "string",
+                                        "enum": [
+                                            "ACTIVE",
+                                            "INACTIVE"
+                                        ],
+                                        "example": "ACTIVE"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Therapist updated",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Therapist"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Therapist not found"
+                    }
+                }
+            },
+            "delete": {
+                "tags": [
+                    "Therapists"
+                ],
+                "summary": "Delete therapist",
+                "operationId": "1e48c616006496e161057ec9a4a20972",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Therapist deleted",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Therapist deleted successfully"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/api/therapists/{id}/availability": {
+            "put": {
+                "tags": [
+                    "Therapists"
+                ],
+                "summary": "Set therapist availability",
+                "operationId": "b84bdf2e0ecdf63a8a3ed98d71e2fe53",
+                "parameters": [
+                    {
+                        "name": "id",
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "availability"
+                                ],
+                                "properties": {
+                                    "availability": {
+                                        "description": "Availability times",
+                                        "type": "array",
+                                        "items": {
+                                            "type": "string"
+                                        },
+                                        "example": [
+                                            "Mon-Fri: 9:00 AM - 5:00 PM",
+                                            "Sat: 10:00 AM - 2:00 PM"
+                                        ]
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Therapist availability updated",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Availability updated successfully"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    },
+                    "404": {
+                        "description": "Therapist not found"
+                    }
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Location": {
+                "title": "Location",
+                "required": [
+                    "id",
+                    "name",
+                    "address",
+                    "contact",
+                    "business_hours",
+                    "status",
+                    "user_id"
+                ],
+                "properties": {
+                    "name": {
+                        "description": "Name of the location",
+                        "type": "string",
+                        "example": "Main Office"
+                    },
+                    "address": {
+                        "description": "Address of the location",
+                        "properties": {
+                            "street": {
+                                "description": "Street address",
+                                "type": "string"
+                            },
+                            "city": {
+                                "description": "City name",
+                                "type": "string"
+                            },
+                            "state": {
+                                "description": "State name",
+                                "type": "string"
+                            },
+                            "postal_code": {
+                                "description": "Postal code",
+                                "type": "string"
+                            },
+                            "country": {
+                                "description": "Country name",
+                                "type": "string"
+                            }
+                        },
+                        "type": "object",
+                        "example": {
+                            "street": "123 Main Street",
+                            "city": "Springfield",
+                            "state": "Illinois",
+                            "postal_code": "62704",
+                            "country": "USA"
+                        }
+                    },
+                    "contact": {
+                        "description": "Contact information",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "example": [
+                            "123-456-7890",
+                            "email@example.com"
+                        ]
+                    },
+                    "business_hours": {
+                        "description": "Business hours for each day of the week",
+                        "properties": {
+                            "Monday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "on"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "9:00 AM - 5:00 PM"
+                                    }
+                                },
+                                "type": "object"
+                            },
+                            "Tuesday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "on"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "9:00 AM - 5:00 PM"
+                                    }
+                                },
+                                "type": "object"
+                            },
+                            "Wednesday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "on"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "9:00 AM - 5:00 PM"
+                                    }
+                                },
+                                "type": "object"
+                            },
+                            "Thursday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "on"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "9:00 AM - 5:00 PM"
+                                    }
+                                },
+                                "type": "object"
+                            },
+                            "Friday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "on"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "9:00 AM - 5:00 PM"
+                                    }
+                                },
+                                "type": "object"
+                            },
+                            "Saturday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "off"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "closed"
+                                    }
+                                },
+                                "type": "object"
+                            },
+                            "Sunday": {
+                                "properties": {
+                                    "status": {
+                                        "type": "string",
+                                        "enum": [
+                                            "off",
+                                            "on"
+                                        ],
+                                        "example": "off"
+                                    },
+                                    "hours": {
+                                        "type": "string",
+                                        "example": "closed"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        },
+                        "type": "object"
+                    },
+                    "status": {
+                        "description": "Status of the location",
+                        "type": "string",
+                        "enum": [
+                            "ACTIVE",
+                            "INACTIVE"
+                        ],
+                        "example": "ACTIVE"
+                    },
+                    "user_id": {
+                        "description": "User ID associated with the location",
+                        "type": "uuid",
+                        "example": "e4b3a1d6-7294-4f96-9b68-2baf0d52a4c7"
+                    },
+                    "created_at": {
+                        "description": "Creation timestamp",
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2025-01-13T12:34:56Z"
+                    },
+                    "updated_at": {
+                        "description": "Last update timestamp",
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2025-01-14T12:34:56Z"
+                    }
+                },
+                "type": "object"
+            },
+            "Therapist": {
+                "title": "Therapist",
+                "required": [
+                    "id",
+                    "name",
+                    "contact",
+                    "skills",
+                    "years_of_experience",
+                    "certification_details",
+                    "assigned_location",
+                    "status"
+                ],
+                "properties": {
+                    "id": {
+                        "description": "ID of the therapist",
+                        "type": "string",
+                        "example": "12345"
+                    },
+                    "name": {
+                        "description": "Name of the therapist",
+                        "type": "string",
+                        "example": "John Doe"
+                    },
+                    "specialty": {
+                        "description": "specialty of the therapist",
+                        "type": "string",
+                        "example": "General"
+                    },
+                    "contact": {
+                        "description": "Contact information",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "example": [
+                            "123-456-7890",
+                            "john@example.com"
+                        ]
+                    },
+                    "skills": {
+                        "description": "Skills of the therapist",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "example": [
+                            "Cognitive Behavioral Therapy",
+                            "Family Therapy"
+                        ]
+                    },
+                    "years_of_experience": {
+                        "description": "Years of experience",
+                        "type": "integer",
+                        "example": 5
+                    },
+                    "certification_details": {
+                        "description": "Certification details",
+                        "type": "string",
+                        "example": "Licensed Clinical Social Worker"
+                    },
+                    "assigned_location_id": {
+                        "description": "Location where the therapist works",
+                        "type": "string",
+                        "example": "c7911f58-0af1-46dc-9ce1-66a28a434250"
+                    },
+                    "availability": {
+                        "description": "Availability times for the therapist",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "example": [
+                            "Mon-Fri: 9:00 AM - 5:00 PM",
+                            "Sat: 10:00 AM - 2:00 PM"
+                        ]
+                    },
+                    "status": {
+                        "description": "Status of the therapist",
+                        "type": "string",
+                        "enum": [
+                            "ACTIVE",
+                            "INACTIVE"
+                        ],
+                        "example": "ACTIVE"
+                    },
+                    "created_at": {
+                        "description": "Creation timestamp",
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2025-01-14T12:34:56Z"
+                    },
+                    "updated_at": {
+                        "description": "Last update timestamp",
+                        "type": "string",
+                        "format": "date-time",
+                        "example": "2025-01-14T12:34:56Z"
+                    }
+                },
+                "type": "object"
+            }
+        },
+        "securitySchemes": {
+            "bearerAuth": {
+                "type": "http",
+                "name": "Authorization",
+                "in": "header",
+                "bearerFormat": "JWT",
+                "scheme": "bearer"
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Locations",
+            "description": "Locations"
+        },
+        {
+            "name": "Therapists",
+            "description": "Therapists"
+        }
+    ]
+}

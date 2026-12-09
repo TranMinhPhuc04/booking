@@ -1,0 +1,17 @@
+.active-breadcrumb {
+  color: black !important;
+}
+
+.breadcrumb-item {
+  transition: all 0.5s;
+  text-decoration: none;
+  font-size: 14px;
+  color: #717680;
+  font-weight: 400;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.breadcrumb-item:hover {
+  color: #f36f40;
+}

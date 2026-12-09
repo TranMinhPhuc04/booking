@@ -1,0 +1,394 @@
+{
+    "editAccess": {
+      "actions": {
+      "save": "Lưu",
+      "saving": "Đang lưu...",
+      "cancel": "Hủy",
+      "change": "Thay đổi",
+      "update": "Cập nhật"
+      },
+      "labels": {
+      "active": "Kích hoạt",
+      "loggedInAs": {
+        "label": "Đăng nhập dưới tên",
+        "description": "Nhân viên có thể đăng nhập bằng tài khoản của họ ở mọi thiết bị."
+      },
+      "role": {
+        "label": "Vai trò",
+        "description": "Gán mức truy cập theo vai trò."
+      },
+      "location": {
+        "label": "Chi nhánh",
+        "description": "Thay đổi chi nhánh của nhân viên."
+      }
+    },
+
+    "accessPermissions": {
+      "all-access": "Toàn quyền",
+      "some-access": "Tuỳ chỉnh quyền",
+      "no-access": "Không có quyền"
+    },
+
+      "placeholders": {
+      "selectLocations": "Chọn chi nhánh",
+      "searchRoles": "Tìm kiếm vai trò..."
+      },
+
+      "modals": {
+        "changeRole": {
+        "title": "Thay đổi vai trò",
+        "description": "Thay đổi vai trò của nhân viên."
+      }
+    },
+
+    "notifications": {
+      "permissionsAndLocationsSuccess": "Cập nhật quyền và chi nhánh thành công!",
+      "permissionsSuccess": "Cập nhật quyền thành công!",
+      "locationsSuccess": "Cập nhật chi nhánh thành công!",
+      "permissionsLocationsPartial": "Đã lưu quyền nhưng cập nhật chi nhánh thất bại. Vui lòng thử lại.",
+      "permissionsError": "Lưu quyền thất bại. Vui lòng thử lại.",
+      "loadError": "Tải quyền và chi nhánh thất bại.",
+      "roleSuccess": "Cập nhật vai trò thành công!",
+      "roleError": "Cập nhật vai trò thất bại.",
+      "roleInvalid": "Vui lòng chọn vai trò hợp lệ"
+    },
+    "permissions": {
+      "booking": {
+        "name": "Đặt lịch",
+        "description": "Quyền truy cập tất cả tính năng và cài đặt liên quan đến đặt lịch.",
+        "manage": {
+          "name": "Quản lý đặt lịch",
+          "cancel": "Hủy đặt lịch",
+          "checkout-service-booking": "Thanh toán đặt lịch dịch vụ",
+          "comment-booking": "Bình luận đặt lịch",
+          "complete-service-booking": "Hoàn tất đặt lịch dịch vụ",
+          "confirm-unconfirm": "Xác nhận / Bỏ xác nhận",
+          "create": "Tạo đặt lịch",
+          "deposit-service-booking": "Đặt cọc đặt lịch dịch vụ",
+          "discount-service-booking": "Giảm giá đặt lịch dịch vụ",
+          "edit-booking": "Chỉnh sửa đặt lịch",
+          "reschedule-service-booking": "Dời lịch đặt lịch dịch vụ",
+          "sale-note-image": "Tải ảnh phiếu bán hàng",
+          "start-service-booking": "Bắt đầu đặt lịch dịch vụ",
+          "walk-in": "Đặt lịch trong ngày"
+        },
+        "view": {
+          "name": "Xem đặt lịch",
+          "assigned_only": "Chỉ xem lịch được phân công",
+          "client-information": "Xem thông tin khách hàng",
+          "confirmed": "Xem lịch đã xác nhận",
+          "consent_form": "Xem phiếu đồng ý",
+          "payment_history": "Xem lịch sử thanh toán",
+          "view_booking_page": "Xem trang đặt lịch",
+          "view_comment": "Xem bình luận"
+        }
+      },
+      "booking_list": {
+        "name": "Danh sách đặt lịch",
+        "description": "Truy cập danh sách đặt lịch và công cụ quản lý.",
+        "manage": {
+          "name": "Quản lý danh sách đặt lịch",
+          "change-create-by": "Thay đổi người tạo",
+          "export-file": "Xuất danh sách đặt lịch"
+        },
+        "view": {
+          "name": "Xem danh sách đặt lịch",
+          "bookingid-page": "Xem trang Booking ID"
+        }
+      },
+      "brand-management": {
+        "name": "Quản trị thương hiệu",
+        "description": "Quản trị tính năng và cấu hình thương hiệu.",
+        "manage": {
+          "name": "Quản lý thương hiệu",
+          "assign_brand": "Gán thương hiệu",
+          "register_user": "Đăng ký người dùng",
+          "unassign_brand": "Bỏ gán thương hiệu"
+        },
+        "view": {
+          "name": "Xem thương hiệu",
+          "brand-page": "Xem trang quản lý thương hiệu"
+        }
+      },
+      "brands": {
+        "name": "Thương hiệu",
+        "description": "Truy cập thông tin và thao tác với thương hiệu.",
+        "manage": {
+          "name": "Quản lý thương hiệu",
+          "create": "Tạo thương hiệu",
+          "edit": "Chỉnh sửa thương hiệu",
+          "enable": "Bật/Tắt thương hiệu"
+        },
+        "view": {
+          "name": "Xem thương hiệu",
+          "brands-page": "Xem trang danh sách thương hiệu",
+          "detail-page": "Xem chi tiết thương hiệu"
+        }
+      },
+      "consent_form": {
+        "name": "Phiếu đồng ý",
+        "description": "Quản lý phiếu đồng ý.",
+        "manage": {
+          "name": "Quản lý phiếu đồng ý",
+          "add-question": "Thêm câu hỏi",
+          "create": "Tạo phiếu đồng ý",
+          "delete": "Xóa phiếu đồng ý",
+          "edit": "Chỉnh sửa phiếu đồng ý"
+        },
+        "view": {
+          "name": "Xem phiếu đồng ý",
+          "consent-form-page": "Xem trang phiếu đồng ý",
+          "detail-page": "Xem chi tiết phiếu đồng ý"
+        }
+      },
+      "customers": {
+        "name": "Khách hàng",
+        "description": "Truy cập các thao tác liên quan đến khách hàng.",
+        "manage": {
+          "name": "Quản lý khách hàng",
+          "create": "Tạo khách hàng",
+          "delete": "Xóa khách hàng",
+          "edit": "Chỉnh sửa khách hàng"
+        },
+        "view": {
+          "name": "Xem khách hàng",
+          "customer-page": "Xem trang khách hàng",
+          "detail-page": "Xem chi tiết khách hàng"
+        }
+      },
+      "instructions": {
+        "name": "Hướng dẫn",
+        "description": "Quản lý nội dung hướng dẫn.",
+        "manage": {
+          "name": "Quản lý hướng dẫn",
+          "create": "Tạo hướng dẫn",
+          "delete": "Xóa hướng dẫn",
+          "edit": "Chỉnh sửa hướng dẫn"
+        },
+        "view": {
+          "name": "Xem hướng dẫn",
+          "all": "Xem tất cả hướng dẫn"
+        }
+      },
+      "locations": {
+        "name": "Chi nhánh",
+        "description": "Quản lý chi nhánh và thông tin liên quan.",
+        "manage": {
+          "name": "Quản lý chi nhánh",
+          "assign_location_to_employee": "Áp dụng chi nhánh cho nhân viên",
+          "create": "Tạo chi nhánh",
+          "delete": "Xóa chi nhánh",
+          "edit": "Chỉnh sửa chi nhánh",
+          "enable": "Bật/Tắt chi nhánh"
+        },
+        "view": {
+          "name": "Xem chi nhánh",
+          "detail-page": "Xem chi tiết chi nhánh",
+          "location-page": "Xem trang chi nhánh"
+        }
+      },
+      "privacy": {
+        "name": "Bảo mật & Điều khoản",
+        "description": "Quản lý nội dung bảo mật và điều khoản.",
+        "manage": {
+          "name": "Quản lý Bảo mật & Điều khoản",
+          "edit_privacy": "Chỉnh sửa Chính sách bảo mật",
+          "edit_term": "Chỉnh sửa Điều khoản dịch vụ"
+        },
+        "view": {
+          "name": "Xem Bảo mật & Điều khoản",
+          "privacy-term-page": "Xem trang tổng quan Bảo mật/Điều khoản"
+        }
+      },
+      "promotion": {
+        "name": "Khuyến mãi",
+        "description": "Quản lý khuyến mãi và phiếu giảm giá.",
+        "manage": {
+          "name": "Quản lý khuyến mãi",
+          "delete-coupon": "Xóa phiếu giảm giá"
+        },
+        "view": {
+          "name": "Xem khuyến mãi",
+          "coupon-page": "Xem trang phiếu giảm giá",
+          "voucher-page": "Xem trang mã giảm giá"
+        }
+      },
+      "revenue": {
+        "name": "Doanh thu",
+        "description": "Theo dõi và báo cáo doanh thu.",
+        "manage": {
+          "name": "Quản lý doanh thu",
+          "edit": "Chỉnh sửa doanh thu"
+        },
+        "view": {
+          "name": "Xem doanh thu",
+          "location_revenue": "Xem trang Doanh thu theo chi nhánh",
+          "revenue-page": "Xem trang Doanh thu",
+          "therapist_revenue": "Xem trang Doanh thu theo nhân viên"
+        }
+      },
+      "role": {
+        "name": "Vai trò",
+        "description": "Quản lý vai trò và phân quyền.",
+        "manage": {
+          "name": "Quản lý vai trò",
+          "add_new_role": "Thêm vai trò mới",
+          "change_account_status": "Thay đổi trạng thái tài khoản",
+          "delete_role": "Xóa vai trò",
+          "update_role_permission": "Cập nhật quyền của vai trò",
+          "update_user_permission": "Cập nhật quyền người dùng",
+          "update_user_role": "Cập nhật vai trò người dùng"
+        },
+        "view": {
+          "name": "Xem vai trò",
+          "role_management": "Xem quản lý vai trò",
+          "staff_access": "Xem quyền truy cập nhân viên"
+        }
+      },
+      "roster": {
+        "name": "Lịch làm việc",
+        "description": "Lịch công và thao tác liên quan.",
+        "manage": {
+          "name": "Quản lý lịch làm việc",
+          "register": "Đăng ký lịch",
+          "remove": "Xóa lịch"
+        },
+        "view": {
+          "name": "Xem lịch làm việc",
+          "roster-page": "Xem trang lịch làm việc"
+        }
+      },
+      "sale": {
+        "name": "Kinh doanh",
+        "description": "Hiệu suất bán hàng và KPI.",
+        "manage": {
+          "name": "Quản lý kinh doanh",
+          "add_sale_person_kpis": "Thêm KPI bán hàng",
+          "edit_sale_person_kpis": "Chỉnh sửa KPI bán hàng"
+        },
+        "view": {
+          "name": "Xem kinh doanh",
+          "business_analytics": "Xem phân tích kinh doanh",
+          "overview_dashboard": "Xem tổng quan dashboard",
+          "sale_person_kpis": "Xem KPI nhân viên kinh doanh"
+        }
+      },
+      "service_groups": {
+        "name": "Nhóm dịch vụ",
+        "description": "Quản lý nhóm dịch vụ.",
+        "manage": {
+          "name": "Quản lý nhóm dịch vụ",
+          "create": "Tạo nhóm dịch vụ",
+          "delete": "Xóa nhóm dịch vụ",
+          "edit": "Chỉnh sửa nhóm dịch vụ"
+        },
+        "view": {
+          "name": "Xem nhóm dịch vụ",
+          "detail-service-groups": "Xem chi tiết nhóm dịch vụ",
+          "service-group-page": "Xem trang nhóm dịch vụ"
+        }
+      },
+      "services": {
+        "name": "Dịch vụ",
+        "description": "Quản lý toàn bộ dịch vụ.",
+        "manage": {
+          "name": "Quản lý dịch vụ",
+          "create": "Tạo dịch vụ",
+          "delete": "Xóa dịch vụ",
+          "edit": "Chỉnh sửa dịch vụ",
+          "enable": "Bật/Tắt dịch vụ"
+        },
+        "view": {
+          "name": "Xem dịch vụ",
+          "detail-page": "Xem chi tiết dịch vụ",
+          "services-page": "Xem trang danh sách dịch vụ"
+        }
+      },
+      "therapists": {
+        "name": "Nhân viên",
+        "description": "Quản lý hồ sơ nhân viên.",
+        "manage": {
+          "name": "Quản lý nhân viên",
+          "create": "Tạo nhân viên",
+          "delete": "Xóa nhân viên",
+          "edit": "Chỉnh sửa nhân viên",
+          "enable": "Bật/Tắt nhân viên"
+        },
+        "view": {
+          "name": "Xem kỹ thuật viên",
+          "detail-page": "Xem chi tiết kỹ thuật viên",
+          "therapist-page": "Xem trang danh sách kỹ thuật viên"
+        }
+      },
+      "timesheet": {
+        "name": "Chấm công",
+        "description": "Quản lý chấm công.",
+        "manage": {
+          "name": "Quản lý chấm công",
+          "delete": "Xóa chấm công",
+          "edit": "Chỉnh sửa chấm công"
+        },
+        "view": {
+          "name": "Xem chấm công",
+          "all": "Xem tất cả chấm công"
+        }
+      },
+      "transactions": {
+        "name": "Giao dịch",
+        "description": "Truy cập dữ liệu giao dịch.",
+        "view": {
+          "name": "Xem giao dịch",
+          "all": "Xem tất cả giao dịch"
+        }
+      }
+    },
+    "table": {
+      "headers": {
+        "name": "Tên",
+        "role": "Vai trò",
+        "status": "Trạng thái",
+        "access": "Quyền"
+      },
+      "status": {
+        "active": "Đang hoạt động",
+        "inactive": "Ngừng hoạt động"
+      },
+      "actions": {
+        "fullAccess": "Toàn quyền",
+        "editAccess": "Chỉnh sửa quyền",
+        "giveAccess": "Cấp quyền"
+      },
+      "messages": {
+        "updating": "Đang cập nhật quyền...",
+        "emptyTitle": "Không tìm thấy nhân viên",
+        "emptyHint": "Hãy thử thay đổi từ khóa hoặc bộ lọc",
+        "showing": "Hiển thị {{from}}–{{to}} trên tổng {{total}} kết quả"
+      }
+    },
+    "page": {
+      "tabs": {
+        "roleManagement": "Quản lý vai trò",
+        "staffAccess": "Quyền nhân viên"
+      },
+      "filters": {
+        "searchByName": "Tìm theo tên",
+        "searchByRoleName": "Tìm theo tên vai trò",
+        "roleLabel": "Vai trò",
+        "allRoles": "Tất cả vai trò"
+      },
+      "breadcrumbs": {
+        "roleAccess": "Quyền truy cập"
+      },
+      "actions": {
+        "addRole": "Thêm vai trò"
+      },
+      "account": {
+        "section": "TÀI KHOẢN",
+        "tabs": {
+          "myDetails": "Thông tin của tôi",
+          "staffAccess": "Quyền nhân viên"
+        }
+      }
+    }
+  }
+}

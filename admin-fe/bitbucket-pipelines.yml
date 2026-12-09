@@ -1,0 +1,78 @@
+image: node:18
+
+options:
+  size: 2x
+
+pipelines:
+  branches:
+    main:
+      - step:
+          name: 🚀 Deploy to Production
+          services:
+            - docker
+          caches:
+            - docker
+          script:
+            - echo "$DOCKERHUB_PASSWORD" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+            - docker build -t eyedesign/eds:admin-fe .
+            - docker push eyedesign/eds:admin-fe
+            - pipe: atlassian/ssh-run:0.4.1
+              variables:
+                SSH_USER: 'root'
+                SERVER: '88.222.212.64'
+                COMMAND: |
+                  cd EDS/dev && \
+                  docker pull eyedesign/eds:admin-fe && \
+                  docker compose up -d
+
+    staging:
+      - step:
+          name: 🚀 Deploy to Staging
+          services:
+            - docker
+          caches:
+            - docker
+          script:
+            - echo "$DOCKERHUB_PASSWORD" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+            - docker build -t eyedesign/eds:admin-fe .
+            - docker push eyedesign/eds:admin-fe
+            - pipe: atlassian/ssh-run:0.4.1
+              variables:
+                SSH_USER: 'root'
+                SERVER: '88.222.212.64'
+                COMMAND: |
+                  cd EDS/dev && \
+                  docker pull eyedesign/eds:admin-fe && \
+                  docker compose up -d
+
+
+    feature/*:
+      - step:
+          name: 🛠 Build Feature Branch
+          services:
+            - docker
+          caches:
+            - docker
+          script:
+            - echo "$DOCKERHUB_PASSWORD" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+            - export TAG="eyedesign/eds:admin-fe-feature-${BITBUCKET_BRANCH//\//-}"
+            - docker build -t $TAG .
+            - docker push $TAG
+
+    hotfix/*:
+      - step:
+          name: 🛠 Build Hotfix Branch
+          services:
+            - docker
+          caches:
+            - docker
+          script:
+            - echo "$DOCKERHUB_PASSWORD" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
+            - export TAG="eyedesign/eds:admin-fe-hotfix-${BITBUCKET_BRANCH//\//-}"
+            - docker build -t $TAG .
+            - docker push $TAG
+
+definitions:
+  services:
+    docker:
+      memory: 2048

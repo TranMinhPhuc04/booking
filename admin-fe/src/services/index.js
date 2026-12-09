@@ -1,0 +1,9 @@
+export { default as AuthServices } from './Auth.services';
+export { default as LocationServices } from './Location.services';
+export { default as TherapistServices } from './Therapist.services';
+export { default as Services } from './Services.services';
+export { default as RosterServices } from './Rosters.services';
+export { default as CategoryServices } from './Category.services';
+export { default as TenantServices } from './Tenant.services';
+export { default as InstructionsServices } from './Instructions.services';
+export { default as AttendanceServices } from './Attendance.services';

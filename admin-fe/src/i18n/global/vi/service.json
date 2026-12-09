@@ -1,0 +1,198 @@
+{
+  "title": "Quản lý dịch vụ",
+  "searchPlaceholder": "Tìm kiếm dịch vụ...",
+  "tabs": {
+    "services": "Dịch vụ",
+    "groups": "Nhóm dịch vụ"
+  },
+  "breadcrumbs": {
+    "list": "Dịch vụ",
+    "groups": "Nhóm dịch vụ",
+    "create": "Tạo dịch vụ",
+    "detail": "Chi tiết dịch vụ",
+    "edit": "Sửa dịch vụ"
+  },
+  "filters": {
+    "tag": {
+      "all": "Tất cả",
+      "popular": "Phổ biến",
+      "discount": "Giảm giá",
+      "hot": "Hot",
+      "new": "Mới",
+      "private": "Riêng tư",
+      "public": "Công khai",
+      "clear": "Xóa"
+    },
+    "group": {
+      "all": "Tất cả nhóm"
+    },
+    "serviceType": {
+      "label": "Loại dịch vụ:",
+      "all": "Tất cả loại",
+      "treatment": "Điều trị",
+      "touchUp": "Dặm lại"
+    }
+  },
+  "empty": {
+    "title": "Không tìm thấy dịch vụ",
+    "hint": "Hãy thử thay đổi từ khóa hoặc bộ lọc để tìm kết quả phù hợp."
+  },
+  "notifications": {
+    "createdSuccess": "Tạo dịch vụ thành công",
+    "createdFailed": "Tạo dịch vụ thất bại",
+    "unexpected": "Đã xảy ra lỗi không mong muốn!"
+  },
+  "create": {
+    "title": "Tạo dịch vụ",
+    "heading": "Tạo dịch vụ",
+    "sections": {
+      "basic": "Thông tin cơ bản",
+      "description": "Mô tả",
+      "pricing": "Giá & Thời lượng",
+      "settings": "Thiết lập dịch vụ"
+    },
+    "fields": {
+      "name": { "label": "Tên dịch vụ*", "placeholder": "Nhập tên dịch vụ" },
+      "group": { "label": "Nhóm dịch vụ*", "placeholder": "Chọn nhóm dịch vụ" },
+      "type": { "label": "Loại dịch vụ*", "placeholder": "Chọn loại dịch vụ" },
+      "complementary": { "label": "Dịch vụ đi kèm", "enable": "Bật dịch vụ đi kèm" },
+      "price": { "label": "Giá", "placeholder": "Nhập giá" },
+      "deposit": { "label": "Đặt cọc", "placeholder": "Nhập tiền cọc" },
+      "duration": {
+        "label": "Thời lượng*",
+        "placeholder": "Nhập số phút",
+        "hint": "Nhập thời gian dịch vụ theo phút"
+      },
+      "visibility": { "label": "Kiểu dịch vụ*", "public": "Công khai", "private": "Riêng tư" },
+      "touchUp": { "label": "Dặm lại", "afterDays": "Dặm lại sau (ngày)" },
+      "status": { "label": "Trạng thái", "placeholder": "Chọn trạng thái", "active": "Hoạt động", "inactive": "Không hoạt động" },
+      "tags": { "label": "Nhãn*", "placeholder": "Chọn nhãn" }
+    },
+    "serviceType": { "treatment": "Điều trị", "touchUp": "Dặm lại" },
+    "actions": { "cancel": "Hủy", "create": "Tạo dịch vụ" }
+  },
+  "update": {
+    "title": "Cập nhật dịch vụ",
+    "heading": "Cập nhật dịch vụ",
+    "sections": {
+      "basic": "Thông tin cơ bản",
+      "description": "Mô tả",
+      "pricing": "Giá & Thời lượng",
+      "settings": "Thiết lập dịch vụ"
+    },
+    "fields": {
+      "name": { "label": "Tên dịch vụ*", "placeholder": "Nhập tên dịch vụ" },
+      "group": { "label": "Nhóm dịch vụ*", "placeholder": "Chọn nhóm dịch vụ" },
+      "type": { "label": "Loại dịch vụ*", "placeholder": "Chọn loại dịch vụ" },
+      "complementary": { "label": "Dịch vụ đi kèm", "enable": "Bật dịch vụ đi kèm" },
+      "price": { "label": "Giá*", "placeholder": "Nhập giá" },
+      "deposit": { "label": "Đặt cọc*", "placeholder": "Nhập tiền cọc" },
+      "duration": { "label": "Thời lượng*", "placeholder": "Nhập số phút", "hint": "Nhập thời gian dịch vụ theo phút" },
+      "visibility": { "label": "Kiểu dịch vụ*", "public": "Công khai", "private": "Riêng tư" },
+      "touchUp": { "label": "Dặm lại", "afterDays": "Dặm lại sau (ngày)" },
+      "status": { "label": "Trạng thái", "placeholder": "Chọn trạng thái", "active": "Hoạt động", "inactive": "Không hoạt động" },
+      "tags": { "label": "Nhãn*", "placeholder": "Chọn nhãn" }
+    },
+    "serviceType": { "treatment": "Điều trị", "touchUp": "Dặm lại" },
+    "actions": { "cancel": "Hủy", "update": "Cập nhật dịch vụ" }
+  },
+  "detail": {
+    "title": "Chi tiết dịch vụ",
+    "heading": "Chi tiết dịch vụ",
+    "sections": {
+      "basic": "Thông tin cơ bản",
+      "description": "Mô tả",
+      "pricing": "Giá & Thời lượng",
+      "settings": "Thiết lập dịch vụ"
+    },
+    "actions": { "back": "Quay lại", "edit": "Sửa dịch vụ" },
+    "fields": {
+      "name": "Tên dịch vụ",
+      "group": "Nhóm dịch vụ",
+      "type": "Loại dịch vụ",
+      "complementary": "Dịch vụ đi kèm",
+      "enableComplementary": "Bật dịch vụ đi kèm",
+      "visibility": "Kiểu dịch vụ",
+      "public": "Công khai",
+      "private": "Riêng tư",
+      "touchUp": "Dặm lại",
+      "touchUpAfter": "Dặm lại sau (ngày)",
+      "price": "Giá",
+      "deposit": "Đặt cọc",
+      "duration": "Thời lượng",
+      "durationHint": "Nhập thời gian dịch vụ theo phút",
+      "status": "Trạng thái",
+      "tags": "Nhãn"
+    },
+    "serviceType": { "treatment": "Điều trị", "touchUp": "Dặm lại" },
+    "status": { "active": "Hoạt động", "inactive": "Không hoạt động" }
+  },
+  "edit": {
+    "title": "Chỉnh sửa dịch vụ trong booking",
+    "sections": {
+      "customer": "Khách hàng",
+      "changeService": "Đổi dịch vụ",
+      "currentService": "Thông tin dịch vụ hiện tại",
+      "serviceAfterUpdate": "Dịch vụ sau khi cập nhật"
+    },
+    "customer": {
+      "name": "Tên khách hàng",
+      "phone": "Số điện thoại",
+      "email": "Email",
+      "note": "Ghi chú booking"
+    },
+    "fields": {
+      "discountAmount": "Giảm giá ($)",
+      "currentDeposit": "Tiền cọc hiện tại ($)",
+      "addMoreDeposit": "Thêm tiền cọc ($)",
+      "searchService": "Tìm dịch vụ cần thay đổi"
+    },
+    "actions": {
+      "updateBooking": "Cập nhật booking",
+      "cancel": "Hủy",
+      "saveChanges": "Lưu thay đổi",
+      "done": "Xong",
+      "editService": "Chỉnh sửa dịch vụ"
+    }
+  },
+  "validation": {
+    "name": {
+      "required": "Tên dịch vụ là bắt buộc",
+      "minLength": "Tên phải có ít nhất 3 ký tự"
+    },
+    "group": {
+      "required": "Nhóm dịch vụ là bắt buộc"
+    },
+    "type": {
+      "required": "Loại dịch vụ là bắt buộc",
+      "invalid": "Loại dịch vụ phải là treatment hoặc touch-up"
+    },
+    "duration": {
+      "typeError": "Thời lượng phải là số",
+      "required": "Thời lượng là bắt buộc",
+      "min": "Thời lượng phải lớn hơn 0"
+    },
+    "deposit": {
+      "typeError": "Tiền cọc phải là số",
+      "required": "Tiền cọc là bắt buộc",
+      "min": "Tiền cọc phải lớn hơn hoặc bằng 0"
+    },
+    "price": {
+      "typeError": "Giá phải là số",
+      "required": "Giá là bắt buộc",
+      "min": "Giá phải lớn hơn hoặc bằng 0"
+    },
+    "visibility": {
+      "required": "Kiểu dịch vụ là bắt buộc"
+    },
+    "tag": {
+      "required": "Nhãn là bắt buộc",
+      "min": "Phải chọn ít nhất một nhãn"
+    },
+    "touchUpDate": {
+      "typeError": "Phải là số",
+      "min": "Phải lớn hơn hoặc bằng 0",
+      "max": "Phải nhỏ hơn hoặc bằng 99"
+    }
+  }
+}

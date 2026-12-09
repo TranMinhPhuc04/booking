@@ -1,0 +1,48 @@
+{
+  "common": {
+    "title": "KPI Dashboard",
+    "module": "Sale Management",
+    "days": "{{count}} days",
+    "inDays": "in {{count}} days",
+    "vsDays": "vs {{count}} days",
+    "calendar": "Calendar",
+    "calendarDialog": "Select date range",
+    "current": "Current",
+    "allTime": "All time"
+  },
+  "tab": {
+    "kpiDashboard": "KPI Dashboard",
+    "saleManagement": "Sale Management",
+    "businessAnalytics": "Business Analytics"
+  },
+  "salonPerformance": {
+    "title": "SALON PERFORMANCE",
+    "revenue": "Revenue",
+    "projectedRevenue": "Projected Revenue",
+    "bookedRevenue": "Booked revenue",
+    "treatmentStatus": "Treatment status",
+    "badges": {
+      "confirmed": "Confirmed",
+      "done": "Done",
+      "cancel": "Cancel"
+    },
+    "cancelledBookings": "Cancelled Bookings",
+    "cancelledBookingsDescription": "All cancelled bookings",
+    "cancelledValue": "Cancelled Value",
+    "cancelledValueDescription": "Cancelled money"
+  },
+  "salesPerformance": {
+    "title": "SALES PERFORMANCE",
+    "openBookingsNumber": "Open Bookings Number",
+    "openBookingsValue": "Open Bookings Value",
+    "depositCollected": "Deposit Collected",
+    "depositCollectedDescription": "All money received",
+    "balanceDue": "Balance Due",
+    "balanceDueDescription": "Remaining money"
+  },
+  "others": {
+    "title": "OTHERS",
+    "unscheduledBookingsValue": "Unscheduled bookings value",
+    "totalUnscheduledBookings": "Total Unscheduled bookings"
+  }
+}

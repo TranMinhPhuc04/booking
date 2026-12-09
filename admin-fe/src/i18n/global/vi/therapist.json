@@ -1,0 +1,239 @@
+{
+    "title": "Quản lý thợ",
+  "tabs": {
+    "therapists": "Thợ",
+    "timesheet": "Bảng công",
+    "priceTiers": "Bậc giá"
+  },
+    "placeholders": {
+      "search": "Tìm kiếm thợ..."
+    },
+    "availability": {
+      "notSpecified": "Chưa cập nhật",
+      "break": "Nghỉ",
+      "off": "Nghỉ"
+    },
+    "breadcrumbs": {
+      "list": "Thợ",
+      "create": "Tạo thợ",
+      "detail": "Chi tiết thợ"
+    },
+    "card": {
+      "workingToday": "Hôm nay không làm việc",
+      "workingType": {
+        "parttime": "Bán thời gian",
+        "fulltime": "Toàn thời gian"
+      },
+      "locationNA": "Không có",
+      "menu": {
+        "edit": "Chỉnh sửa",
+        "delete": "Xóa"
+      },
+      "confirmDelete": {
+        "message": "Bạn có muốn xóa thợ này không?",
+        "cancel": "Hủy",
+        "delete": "Xóa"
+      },
+      "services": {
+        "title": "Dịch vụ",
+        "count": "{{count}} dịch vụ",
+        "empty": "Không có dịch vụ"
+      }
+    },
+    "bookingModal": {
+      "message": "Thợ này vẫn còn booking đang hoạt động. Bạn phải chuyển các booking đó sang một thợ khác trước khi có thể xóa",
+      "ok": "OK"
+    },
+    "list": {
+      "foundPrefix": "Đã tìm thấy",
+      "totalPrefix": "Tổng",
+      "therapistSingular": "Thợ",
+      "therapistPlural": "Thợ"
+    },
+    "notifications": {
+      "createdSuccess": "Tạo thợ thành công",
+      "createdFailed": "Tạo thợ thất bại",
+      "updatedSuccess": "Cập nhật thợ thành công",
+      "updatedFailed": "Cập nhật thợ thất bại",
+      "deletedSuccess": "Xóa thợ thành công",
+      "deletedFailed": "Xóa thợ thất bại",
+      "unexpected": "Đã xảy ra lỗi không mong muốn!"
+    },
+    "create": {
+      "title": "Tạo thợ",
+      "heading": "Tạo thợ",
+      "sections": {
+        "job": "Thông tin công việc",
+        "payment": "Thông tin thanh toán",
+        "workLocation": "Địa điểm làm việc*"
+      },
+      "gender": {
+        "label": "Giới tính",
+        "male": "Nam",
+        "female": "Nữ",
+        "other": "Khác",
+        "placeholder": "Chọn giới tính"
+      },
+      "workingType": {
+        "label": "Hình thức làm việc",
+        "fulltime": "Toàn thời gian",
+        "parttime": "Bán thời gian"
+      },
+      "fields": {
+        "fullName": {
+          "label": "Họ và tên*",
+          "placeholder": "Nhập họ và tên"
+        },
+        "email": {
+          "label": "Email*",
+          "placeholder": "Nhập email"
+        },
+        "dateOfBirth": {
+          "label": "Ngày sinh"
+        },
+        "phone": {
+          "label": "Số điện thoại*",
+          "placeholder": "Nhập số điện thoại"
+        },
+        "services": {
+          "label": "Dịch vụ*",
+          "placeholderSingle": "Chọn dịch vụ",
+          "placeholder": "Chọn dịch vụ"
+        },
+        "experience": {
+          "label": "Số năm kinh nghiệm",
+          "placeholder": "Nhập số năm kinh nghiệm"
+        },
+        "certification": {
+          "label": "Chứng chỉ/Giấy phép",
+          "placeholder": "Nhập chứng chỉ/giấy phép"
+        },
+        "specialty": {
+          "label": "Chuyên môn",
+          "placeholder": "Nhập chuyên môn"
+        },
+        "ratePerHour": {
+          "label": "Thu nhập theo giờ",
+          "placeholder": "Nhập thu nhập theo giờ"
+        },
+        "accountNumber": {
+          "label": "Số tài khoản",
+          "placeholder": "Nhập số tài khoản"
+        },
+        "bankName": {
+          "label": "Tên ngân hàng",
+          "placeholder": "Nhập tên ngân hàng"
+        },
+        "swiftCode": {
+          "label": "Mã Swift",
+          "placeholder": "Nhập mã Swift"
+        },
+        "workLocation": {
+          "label": "Địa điểm làm việc*",
+          "placeholderSingle": "Chọn địa điểm",
+          "placeholder": "Chọn địa điểm"
+        }
+      },
+      "actions": {
+        "cancel": "Hủy",
+        "submit": "Tạo thợ"
+      },
+      "notifications": {
+        "fetchServicesFailed": "Không thể tải danh sách dịch vụ"
+      }
+    },
+    "detail": {
+      "title": "Chi tiết thợ",
+      "heading": "Chi tiết thợ",
+      "sections": {
+        "job": "Thông tin công việc",
+        "payment": "Thông tin thanh toán",
+        "workLocation": "Địa điểm làm việc*",
+        "workLocationHint": "Thiết lập ca làm để nhận booking."
+      },
+      "gender": {
+        "label": "Giới tính",
+        "male": "Nam",
+        "female": "Nữ",
+        "other": "Khác",
+        "placeholder": "Chọn giới tính"
+      },
+      "fields": {
+        "fullName": {
+          "label": "Họ và tên*",
+          "placeholder": "Nhập họ và tên"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Nhập email",
+          "note": "Email không thể thay đổi sau khi tạo tài khoản"
+        },
+        "dateOfBirth": {
+          "label": "Ngày sinh"
+        },
+        "phone": {
+          "label": "Số điện thoại",
+          "placeholder": "Nhập số điện thoại"
+        },
+        "services": {
+          "label": "Dịch vụ*",
+          "placeholder": "Chọn dịch vụ"
+        },
+        "experience": {
+          "label": "Số năm kinh nghiệm",
+          "placeholder": "Nhập số năm kinh nghiệm"
+        },
+        "certification": {
+          "label": "Chứng chỉ/Giấy phép",
+          "placeholder": "Nhập chứng chỉ/giấy phép"
+        },
+        "specialty": {
+          "label": "Chuyên môn",
+          "placeholder": "Nhập chuyên môn"
+        },
+        "ratePerHour": {
+          "label": "Thu nhập theo giờ",
+          "placeholder": "Nhập thu nhập theo giờ"
+        },
+        "accountNumber": {
+          "label": "Số tài khoản",
+          "placeholder": "Nhập số tài khoản"
+        },
+        "bankName": {
+          "label": "Tên ngân hàng",
+          "placeholder": "Nhập tên ngân hàng"
+        },
+        "swiftCode": {
+          "label": "Mã Swift",
+          "placeholder": "Nhập mã Swift"
+        },
+        "workLocation": {
+          "label": "Địa điểm làm việc*",
+          "placeholderSingle": "Chọn địa điểm",
+          "placeholder": "Chọn địa điểm"
+        }
+      },
+      "workingType": {
+        "label": "Hình thức làm việc",
+        "fulltime": "Toàn thời gian",
+        "parttime": "Bán thời gian"
+      },
+      "actions": {
+        "cancel": "Hủy",
+        "save": "Lưu thay đổi"
+      },
+      "errors": {
+        "cannotChangeLocation": "Không thể thay đổi địa điểm: thợ có booking sắp tới tại địa điểm đã xóa."
+      }
+    },
+    "validation": {
+      "fullNameRequired": "Họ và tên là bắt buộc",
+      "selectOneService": "Vui lòng chọn ít nhất một dịch vụ",
+      "servicesRequired": "Cần chọn dịch vụ",
+      "selectOneLocation": "Vui lòng chọn ít nhất một địa điểm",
+      "locationsRequired": "Cần chọn địa điểm",
+      "phoneRequired": "Số điện thoại là bắt buộc",
+      "emailInvalid": "Email không hợp lệ",
+      "emailRequired": "Email là bắt buộc"
+    }
+  }

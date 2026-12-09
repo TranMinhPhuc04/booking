@@ -1,0 +1,91 @@
+{
+    "editAccess": {
+      "actions": {
+        "save": "Save",
+        "saving": "Saving...",
+        "cancel": "Cancel",
+        "change": "Change",
+        "update": "Update"
+      },
+      "labels": {
+        "active": "Active",
+        "loggedInAs": {
+          "label": "Logged in as",
+          "description": "Staff can access with their own username log in from any device at any time."
+        },
+        "role": {
+          "label": "Role",
+          "description": "Assign access levels to staff by role."
+        },
+        "location": {
+          "label": "Location",
+          "description": "Change the staff location."
+        }
+      },
+      "accessPermissions": {
+        "all-access": "All access",
+        "some-access": "Some access",
+        "no-access": "No access"
+      },
+      "placeholders": {
+        "selectLocations": "Select locations",
+        "searchRoles": "Search roles..."
+      },
+      "modals": {
+        "changeRole": {
+          "title": "Change role",
+          "description": "Change the staff role."
+        }
+      },
+      "table": {
+        "headers": {
+          "name": "Name",
+          "role": "Role",
+          "status": "Status",
+          "access": "Access"
+        },
+        "status": {
+          "active": "Active",
+          "inactive": "Inactive"
+        },
+        "actions": {
+          "fullAccess": "Full access",
+          "editAccess": "Edit access",
+          "giveAccess": "Give access"
+        },
+        "messages": {
+          "updating": "Updating access...",
+          "emptyTitle": "No staff members found",
+          "emptyHint": "Try adjusting your search or filter criteria",
+          "showing": "Showing {{from}} to {{to}} of {{total}} results"
+        }
+      },
+      "page": {
+        "tabs": {
+          "roleManagement": "Role management",
+          "staffAccess": "Staff access"
+        },
+        "filters": {
+          "searchByName": "Search by name",
+          "searchByRoleName": "Search by role name",
+          "roleLabel": "Role",
+          "allRoles": "All roles"
+        },
+        "breadcrumbs": {
+          "roleAccess": "Role access"
+        },
+        "actions": {
+          "addRole": "Add Role"
+        },
+        "account": {
+          "section": "ACCOUNT",
+          "tabs": {
+            "myDetails": "My details",
+            "staffAccess": "Staff access"
+          }
+        }
+      }
+    }
+  }
+  
+  

@@ -1,0 +1,1312 @@
+{
+  "items": [
+    {
+      "id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+      "first_name": "sky sky",
+      "last_name": null,
+      "tenant_id": "9",
+      "name": "sky sky ",
+      "avatar": null,
+      "availability": [
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-12",
+          "hours": [
+            {
+              "from": "2025-11-12 08:00:00",
+              "to": "2025-11-12 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-13",
+          "hours": [
+            {
+              "from": "2025-11-13 08:00:00",
+              "to": "2025-11-13 20:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-14",
+          "hours": [
+            {
+              "from": "2025-11-14 08:00:00",
+              "to": "2025-11-14 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-15",
+          "hours": [
+            {
+              "from": "2025-11-15 00:00:00",
+              "to": "2025-11-15 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9fa322cc-105f-4a3d-a5f3-b4767138e883",
+          "location_name": "SaiGon River",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-17",
+          "hours": [
+            {
+              "from": "2025-11-17 06:00:00",
+              "to": "2025-11-17 18:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-18",
+          "hours": [
+            {
+              "from": "2025-11-18 08:00:00",
+              "to": "2025-11-18 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f938846-e5d7-480f-baf9-3de90df378d0",
+          "location_name": "Landmark 81 Tower",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-20",
+          "hours": [],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-21",
+          "hours": [
+            {
+              "from": "2025-11-21 08:00:00",
+              "to": "2025-11-21 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-22",
+          "hours": [
+            {
+              "from": "2025-11-22 00:00:00",
+              "to": "2025-11-22 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-24",
+          "hours": [
+            {
+              "from": "2025-11-24 08:00:00",
+              "to": "2025-11-24 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "0aa4f2f6-da1e-41bf-9531-d85d44d2c613",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-25",
+          "hours": [
+            {
+              "from": "2025-11-25 08:00:00",
+              "to": "2025-11-25 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        }
+      ],
+      "brand_id": null,
+      "specialty": null,
+      "contact": {
+        "email": "skysky@yopmail.com",
+        "phone_number": "+8435925609"
+      },
+      "skills": null,
+      "years_of_experience": 3,
+      "certification_details": null,
+      "status": "ACTIVE",
+      "working_type": "parttime",
+      "color": "F7B4C5",
+      "services": [
+        {
+          "id": "9f66d8dd-d8c9-4153-bdfb-9e26af8b140a",
+          "name": "Top Eyeliner- New treatment",
+          "price": 895,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 65
+        },
+        {
+          "id": "9f66d8dd-f0ea-4d44-9fe6-4f9939f58118",
+          "name": "Touch up <3 months",
+          "price": 350000,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8dd-fde8-46dd-bd51-d555b861b033",
+          "name": "Touch up 3 months - 6 months",
+          "price": 450,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-2402-4e2b-a7e4-a0b0f6f736fd",
+          "name": "Touch up >6 months  - 1 year",
+          "price": 550,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-284e-4230-98eb-6fcf55f6cd34",
+          "name": "Microblading\/ Ombre brows + Lip",
+          "price": 1790,
+          "duration": "45",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-2eec-4acd-ab63-af0048f324ea",
+          "name": "Combination + Lip",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-677c-43d1-9749-dea246e36ea9",
+          "name": "Micro + Ombre brows + Eyeliner | Lash Enhancement",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-714f-4182-bfb4-545fe5451e46",
+          "name": "Lip + Eyeliner | Top",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-8f0a-4d11-9d97-865ebeeaf73b",
+          "name": "Lip + Eyeliner | Top + Bottom",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-92c5-4528-8b70-58c3f026c5c8",
+          "name": "Lip + Eyeliner | Lash Enhancement",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-d255-457f-8dbb-d04954b390ad",
+          "name": "Classic Eyelash Extensions",
+          "price": 150,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "11",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-db8e-4f2e-a57f-b24c35f83990",
+          "name": "Volume Eyelash Extensions",
+          "price": 200,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "11",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-ea54-40aa-81a8-ebbb6949829f",
+          "name": "Extra Glam Volume Eyelash Extensions",
+          "price": 350,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "11",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-5607-43b5-a48b-7d75285172ea",
+          "name": "Laser Eyeliner- 1st",
+          "price": 500,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 0
+        }
+      ],
+      "locations": [
+        "9fa322cc-105f-4a3d-a5f3-b4767138e883",
+        "9f938846-e5d7-480f-baf9-3de90df378d0",
+        "9f6957d6-16bf-44f7-942a-7676e2fa9a38"
+      ],
+      "service_bookings": "[{\"id\": \"a056b948-489a-4df1-9283-16cb5e485a62\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-12 19:00:00.000000\", \"from_time\": \"2025-11-12 17:30:00.000000\", \"booking_id\": \"a056b948-3f3f-4e0d-a152-1e74aadfc432\", \"created_at\": \"2025-11-12 10:29:21.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-4B9A64A3\", \"booking_note\": null, \"status_request\": \"Approved\"}, {\"id\": \"a05860d1-2660-4886-9c93-b64ee95f37bf\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 10:00:00.000000\", \"from_time\": \"2025-11-13 08:30:00.000000\", \"booking_id\": \"a05860d1-0fc7-4b00-98e2-d61a217969e6\", \"created_at\": \"2025-11-13 06:13:38.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-D2EE78A3\", \"booking_note\": null, \"status_request\": \"InService\"}, {\"id\": \"a05862de-b0e7-4910-bfc2-e4ad8f9307ca\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 15:00:00.000000\", \"from_time\": \"2025-11-13 13:30:00.000000\", \"booking_id\": \"a05862de-a056-4395-9cab-67738136ef89\", \"created_at\": \"2025-11-13 06:19:23.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-E5DF0A43\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05868ed-b1e5-461a-83bc-2414af169ed4\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 16:00:00.000000\", \"from_time\": \"2025-11-13 14:30:00.000000\", \"booking_id\": \"a05868ed-a6d2-42a3-9216-b50dd17aa228\", \"created_at\": \"2025-11-13 06:36:19.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-2697C150\", \"booking_note\": null, \"status_request\": \"Done\"}, {\"id\": \"a0586f31-2e7b-4142-8516-7f5580f6a6e7\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-14 23:30:00.000000\", \"from_time\": \"2025-11-14 22:00:00.000000\", \"booking_id\": \"a0586f31-24cc-4bfc-b979-24d41487d840\", \"created_at\": \"2025-11-13 06:53:50.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-E8BBAF9B\", \"booking_note\": null, \"status_request\": \"Pending\"}, {\"id\": \"a058755e-9600-4c10-90eb-5339bf7cfe3d\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-14 10:30:00.000000\", \"from_time\": \"2025-11-14 09:00:00.000000\", \"booking_id\": \"a058755e-8bc6-4cb6-8620-5501222485ee\", \"created_at\": \"2025-11-13 07:11:06.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-29ED8ECA\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0587625-91fa-4876-867d-1e4a4ff5e32b\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-14 12:45:00.000000\", \"from_time\": \"2025-11-14 11:15:00.000000\", \"booking_id\": \"a0587625-874f-484d-9372-0c2e6809a7d8\", \"created_at\": \"2025-11-13 07:13:17.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-1D0B9E5C\", \"booking_note\": null, \"status_request\": \"Approved\"}, {\"id\": \"a05a24d3-3099-4ba7-a77e-3da6c750a615\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-14 14:45:00.000000\", \"from_time\": \"2025-11-14 13:15:00.000000\", \"booking_id\": \"a05a24d3-2077-4f5b-8be9-237f191d6936\", \"created_at\": \"2025-11-14 03:17:33.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-6F9EFF8A\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a060773b-8011-47f0-bb2c-95df980c4391\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 09:30:00.000000\", \"from_time\": \"2025-11-18 08:00:00.000000\", \"booking_id\": \"a060773b-75c7-4da8-8ed8-ec2018002034\", \"created_at\": \"2025-11-17 06:42:56.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-45D6D480\", \"booking_note\": null, \"status_request\": \"Rejected\"}, {\"id\": \"a0608350-ca08-48d1-b680-e63c71a8b7d1\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 12:00:00.000000\", \"from_time\": \"2025-11-18 10:30:00.000000\", \"booking_id\": \"a0608350-bf15-476b-b046-45aada17c19a\", \"created_at\": \"2025-11-17 07:16:44.000000\", \"service_id\": \"9f66d8dd-c0f3-49b0-a59d-5b2b9881af9a\", \"booking_code\": \"BOOK-B2A193D2\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608363-5364-4d52-9bf9-c492f31802b1\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 11:00:00.000000\", \"from_time\": \"2025-11-18 09:30:00.000000\", \"booking_id\": \"a0608363-47bc-4760-9a39-2e69498c18ba\", \"created_at\": \"2025-11-17 07:16:56.000000\", \"service_id\": \"9f66d8dd-c0f3-49b0-a59d-5b2b9881af9a\", \"booking_code\": \"BOOK-211F853E\", \"booking_note\": null, \"status_request\": \"Rejected\"}, {\"id\": \"a0608619-7f5e-480d-9152-2669515a0311\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 12:30:00.000000\", \"from_time\": \"2025-11-18 11:00:00.000000\", \"booking_id\": \"a0608619-73d9-479c-b158-a1cd88db0c51\", \"created_at\": \"2025-11-17 07:24:31.000000\", \"service_id\": \"9f66d8dd-c0f3-49b0-a59d-5b2b9881af9a\", \"booking_code\": \"BOOK-65B0B1A1\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608926-9db0-4bfc-93da-4c8a14ff10af\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 18:20:00.000000\", \"from_time\": \"2025-11-18 18:15:00.000000\", \"booking_id\": \"a0608926-9307-4d3f-a429-4ad08dac73fd\", \"created_at\": \"2025-11-17 07:33:03.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-1B135598\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06873b0-2ae5-4c77-81c2-a4057f4e490d\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-21 14:00:00.000000\", \"from_time\": \"2025-11-21 13:00:00.000000\", \"booking_id\": \"a06873b0-1f33-4e60-ba00-5cd697cfdd90\", \"created_at\": \"2025-11-21 05:59:39.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-F38339CA\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06873b0-2bfa-4855-af43-4ed5b9197dff\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-21 14:00:00.000000\", \"from_time\": \"2025-11-21 13:00:00.000000\", \"booking_id\": \"a06873b0-1f73-4c33-af93-1b2fd5990ff9\", \"created_at\": \"2025-11-21 05:59:39.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-F38339CA\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}]"
+    },
+    {
+      "id": "6f93bbe3-b9ed-44cc-80d6-ec39aeab7c66",
+      "first_name": "xquy",
+      "last_name": null,
+      "tenant_id": "9",
+      "name": "xquy ",
+      "avatar": null,
+      "availability": [
+        {
+          "therapist_id": "6f93bbe3-b9ed-44cc-80d6-ec39aeab7c66",
+          "location_id": "9f938846-e5d7-480f-baf9-3de90df378d0",
+          "location_name": "Landmark 81 Tower",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-17",
+          "hours": [
+            {
+              "from": "2025-11-17 06:00:00",
+              "to": "2025-11-17 18:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        }
+      ],
+      "brand_id": null,
+      "specialty": null,
+      "contact": {
+        "email": "quy@eds.com",
+        "phone_number": "+840346062720"
+      },
+      "skills": null,
+      "years_of_experience": 0,
+      "certification_details": null,
+      "status": "ACTIVE",
+      "working_type": "parttime",
+      "color": "BCFFCB",
+      "services": [
+        {
+          "id": "9f66d8dd-f0ea-4d44-9fe6-4f9939f58118",
+          "name": "Touch up <3 months",
+          "price": 350000,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        }
+      ],
+      "locations": ["9f938846-e5d7-480f-baf9-3de90df378d0"],
+      "service_bookings": null
+    },
+    {
+      "id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+      "first_name": "Th\u1ee3 c\u00f3 2 location test",
+      "last_name": null,
+      "tenant_id": "9",
+      "name": "Th\u1ee3 c\u00f3 2 location test ",
+      "avatar": null,
+      "availability": [
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-11",
+          "hours": [
+            {
+              "from": "2025-11-11 08:00:00",
+              "to": "2025-11-11 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-12",
+          "hours": [
+            {
+              "from": "2025-11-12 08:00:00",
+              "to": "2025-11-12 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-13",
+          "hours": [
+            {
+              "from": "2025-11-13 08:00:00",
+              "to": "2025-11-13 20:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-14",
+          "hours": [
+            {
+              "from": "2025-11-14 08:00:00",
+              "to": "2025-11-14 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-15",
+          "hours": [
+            {
+              "from": "2025-11-15 00:00:00",
+              "to": "2025-11-15 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-17",
+          "hours": [
+            {
+              "from": "2025-11-17 08:00:00",
+              "to": "2025-11-17 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-18",
+          "hours": [
+            {
+              "from": "2025-11-18 08:00:00",
+              "to": "2025-11-18 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f938846-e5d7-480f-baf9-3de90df378d0",
+          "location_name": "Landmark 81 Tower",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-19",
+          "hours": [
+            {
+              "from": "2025-11-19 06:00:00",
+              "to": "2025-11-19 18:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f938846-e5d7-480f-baf9-3de90df378d0",
+          "location_name": "Landmark 81 Tower",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-20",
+          "hours": [
+            {
+              "from": "2025-11-20 06:00:00",
+              "to": "2025-11-20 18:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-21",
+          "hours": [
+            {
+              "from": "2025-11-21 08:00:00",
+              "to": "2025-11-21 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-22",
+          "hours": [
+            {
+              "from": "2025-11-22 00:00:00",
+              "to": "2025-11-22 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-24",
+          "hours": [
+            {
+              "from": "2025-11-24 08:00:00",
+              "to": "2025-11-24 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "7c0c122f-83c8-4984-b00d-26995c1d8f62",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-25",
+          "hours": [
+            {
+              "from": "2025-11-25 08:00:00",
+              "to": "2025-11-25 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        }
+      ],
+      "brand_id": null,
+      "specialty": null,
+      "contact": {
+        "email": "thofulltime@yopmail.com",
+        "phone_number": "+84359325459"
+      },
+      "skills": null,
+      "years_of_experience": 3,
+      "certification_details": null,
+      "status": "ACTIVE",
+      "working_type": "parttime",
+      "color": "FCCEB3",
+      "services": [
+        {
+          "id": "9f66d8dd-d8c9-4153-bdfb-9e26af8b140a",
+          "name": "Top Eyeliner- New treatment",
+          "price": 895,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 65
+        },
+        {
+          "id": "9f66d8dd-f0ea-4d44-9fe6-4f9939f58118",
+          "name": "Touch up <3 months",
+          "price": 350000,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8dd-fde8-46dd-bd51-d555b861b033",
+          "name": "Touch up 3 months - 6 months",
+          "price": 450,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-2402-4e2b-a7e4-a0b0f6f736fd",
+          "name": "Touch up >6 months  - 1 year",
+          "price": 550,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-284e-4230-98eb-6fcf55f6cd34",
+          "name": "Microblading\/ Ombre brows + Lip",
+          "price": 1790,
+          "duration": "45",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-2eec-4acd-ab63-af0048f324ea",
+          "name": "Combination + Lip",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-426a-4305-92be-87554e741667",
+          "name": "Micro + Ombre brows + Eyeliner | Top",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-54c1-4e15-96db-21ffe9cc0697",
+          "name": "Micro + Ombre brows + Eyeliner | Top + Bottom",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-677c-43d1-9749-dea246e36ea9",
+          "name": "Micro + Ombre brows + Eyeliner | Lash Enhancement",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-714f-4182-bfb4-545fe5451e46",
+          "name": "Lip + Eyeliner | Top",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-8f0a-4d11-9d97-865ebeeaf73b",
+          "name": "Lip + Eyeliner | Top + Bottom",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-50de-4e4f-86f9-f05103f2297d",
+          "name": "Laser SMP",
+          "price": 500,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "10",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-5607-43b5-a48b-7d75285172ea",
+          "name": "Laser Eyeliner- 1st",
+          "price": 500,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-5d36-4ae3-a09f-ab551536b99b",
+          "name": "Microblading- Complementary",
+          "price": 250,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 0,
+          "is_complementary": 1,
+          "service_group_id": "15",
+          "beforeTouchUpDate": 7
+        },
+        {
+          "id": "9f66d8df-6842-4cd6-9898-9dfe8ee58933",
+          "name": "Microblading- Touch-up <3 months",
+          "price": 350,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "15",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-a693-4172-945c-5dd6408689e4",
+          "name": "Hairstrokes- Touch-up <3 months",
+          "price": 350,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "4",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-ac2f-40f3-bc45-b0432af8b5cf",
+          "name": "Hairstrokes- Touch-up 3-6 months",
+          "price": 450,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "4",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-bc50-481b-9a58-d6a2ff0cf3fc",
+          "name": "Hairstrokes- Touch up >6 months- 1 year",
+          "price": 550,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "4",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-c121-4bab-8a85-d15203c32b1d",
+          "name": "Laser Eyebrow- 7th",
+          "price": 195,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-c8a6-4128-8d07-484c06b5c046",
+          "name": "Laser Eyeliner- 5th",
+          "price": 400,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-ccda-4bb3-8210-df3327ddcf68",
+          "name": "Henna Brow + Brow Shape\/ Wax\/ Sculpt",
+          "price": 75,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-d1f4-4519-a4df-6c924b0146e5",
+          "name": "Brow Lamination with Tint\/ Shape",
+          "price": 115,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-db46-403b-8fbc-5b14cb7cce2a",
+          "name": "Brow Lamination with Henna Sculpt\/ Shape",
+          "price": 160,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8df-fae1-49c4-b43a-814e7c72776e",
+          "name": "Brow Lamination + Lash Lift Package",
+          "price": 175,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8e0-139b-4e00-9796-98c81b216bf5",
+          "name": "Fix Eyeliner",
+          "price": 0,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8e0-1d06-4e34-9937-7b9896b7ed5f",
+          "name": "Fix Eyebrow",
+          "price": 0,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8e0-5590-4805-ac73-1f2971834982",
+          "name": "Non-Laser Tattoo Removal- 2nd",
+          "price": 295,
+          "duration": "45",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8e0-5ccd-4998-94aa-000bfd768add",
+          "name": "Non-Laser Tattoo Removal- 3rd",
+          "price": 295,
+          "duration": "45",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "17",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8e0-6455-4c4c-b97c-981714304f2a",
+          "name": "Bottom Eyeliner- New Treatment",
+          "price": 395,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8e0-6844-4aba-afda-f70c31e43dba",
+          "name": "Bottom Eyeliner- Complementary",
+          "price": 250,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f76ceff-2efb-43d3-9fd7-f67d9a492f01",
+          "name": "Test Full Lu\u1ed3ng",
+          "price": 1500000,
+          "duration": "35",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9fe96a44-402b-41fb-8552-76a0bbae5735",
+          "name": "Test",
+          "price": 100,
+          "duration": "120",
+          "visibility": "public",
+          "max_discount": 0,
+          "is_complementary": 1,
+          "service_group_id": "6",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9fe999b1-9315-4bfd-a267-1719130fb891",
+          "name": "lip blush test",
+          "price": 240,
+          "duration": "30",
+          "visibility": "public",
+          "max_discount": 0,
+          "is_complementary": 1,
+          "service_group_id": "6",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "a04c9b6c-6271-4a2d-bde1-85341415ba25",
+          "name": "Fix eye brown test",
+          "price": 10000,
+          "duration": "5",
+          "visibility": "public",
+          "max_discount": 0,
+          "is_complementary": 1,
+          "service_group_id": "a04c9afa-eea2-49ea-a0ad-1b45be9895f2",
+          "beforeTouchUpDate": 0
+        }
+      ],
+      "locations": ["9f6957d6-16bf-44f7-942a-7676e2fa9a38", "9f938846-e5d7-480f-baf9-3de90df378d0"],
+      "service_bookings": "[{\"id\": \"a054992d-6f20-4dea-9d0c-7e46537e48ca\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-11 17:45:00.000000\", \"from_time\": \"2025-11-11 16:15:00.000000\", \"booking_id\": \"a054992d-638f-414a-baf8-82af723f904e\", \"created_at\": \"2025-11-11 09:07:55.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-0C0A1799\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0582ffd-d51a-4116-bedb-b0b7adb8ff9c\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 19:15:00.000000\", \"from_time\": \"2025-11-13 17:45:00.000000\", \"booking_id\": \"a0582ffd-ca7c-4169-b209-832eff3a61ab\", \"created_at\": \"2025-11-13 03:57:07.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-B42C71C1\", \"booking_note\": null, \"status_request\": \"Pending\"}, {\"id\": \"a05860d1-20d3-41eb-94cf-50417ef764ed\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 10:15:00.000000\", \"from_time\": \"2025-11-13 09:45:00.000000\", \"booking_id\": \"a05860d1-0fc7-4b00-98e2-d61a217969e6\", \"created_at\": \"2025-11-13 06:13:38.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-D2EE78A3\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05860d1-2c6b-4f2f-bd8b-7ebf7e6b4e41\", \"price\": 350.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 12:15:00.000000\", \"from_time\": \"2025-11-13 10:45:00.000000\", \"booking_id\": \"a05860d1-0fc7-4b00-98e2-d61a217969e6\", \"created_at\": \"2025-11-13 06:13:38.000000\", \"service_id\": \"9f66d8df-6842-4cd6-9898-9dfe8ee58933\", \"booking_code\": \"BOOK-D2EE78A3\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05861ae-5777-495b-a81c-ed2b287862bb\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 13:30:00.000000\", \"from_time\": \"2025-11-13 13:00:00.000000\", \"booking_id\": \"a05861ae-4c6f-4ef2-ac10-eb726db7a708\", \"created_at\": \"2025-11-13 06:16:03.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-1E438D46\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05862de-abb1-4ce5-b74c-bb6d45a718ff\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 16:00:00.000000\", \"from_time\": \"2025-11-13 15:30:00.000000\", \"booking_id\": \"a05862de-a056-4395-9cab-67738136ef89\", \"created_at\": \"2025-11-13 06:19:23.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-E5DF0A43\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0586462-cc97-4e66-a87e-7ef2518f9f91\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-13 10:45:00.000000\", \"from_time\": \"2025-11-13 10:15:00.000000\", \"booking_id\": \"a0586462-c1f0-41eb-a274-fbd809e3cf4b\", \"created_at\": \"2025-11-13 06:23:37.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-A07C655D\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05a7f60-f241-4cdc-b6ae-4da85acda6f3\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-14 16:15:00.000000\", \"from_time\": \"2025-11-14 14:45:00.000000\", \"booking_id\": \"a05a7f60-ec17-40ca-8b31-44b18a4fe7fd\", \"created_at\": \"2025-11-14 07:30:45.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-B49CFA03\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05aaa80-2e5a-4cb7-80b6-2918d068cdd5\", \"price\": 200.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-14 19:00:00.000000\", \"from_time\": \"2025-11-14 16:30:00.000000\", \"booking_id\": \"a05aaa80-25cd-490d-8f87-ed591500d113\", \"created_at\": \"2025-11-14 09:31:20.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-41083531\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a05f12cf-4c99-4b18-b5e9-b16a191139eb\", \"price\": 200.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 13:00:00.000000\", \"from_time\": \"2025-11-17 10:30:00.000000\", \"booking_id\": \"a05f12cf-4065-49a9-baa3-94caf644844c\", \"created_at\": \"2025-11-16 14:06:19.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-35A25B0C\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06074fa-07b5-4440-8827-70302343487a\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 10:30:00.000000\", \"from_time\": \"2025-11-18 08:00:00.000000\", \"booking_id\": \"a06074f9-fdb4-432c-9a01-360f24228877\", \"created_at\": \"2025-11-17 06:36:38.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-154F5B70\", \"booking_note\": null, \"status_request\": \"Rejected\"}, {\"id\": \"a060773b-8553-4cc8-b71d-75ef328b3a3b\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 15:15:00.000000\", \"from_time\": \"2025-11-17 13:45:00.000000\", \"booking_id\": \"a060773b-75c7-4da8-8ed8-ec2018002034\", \"created_at\": \"2025-11-17 06:42:56.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-45D6D480\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06077c8-8187-46dd-8c69-5c3f6319a1e2\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 17:45:00.000000\", \"from_time\": \"2025-11-17 15:15:00.000000\", \"booking_id\": \"a06077c8-767a-4030-bfca-ec6b8d768aa3\", \"created_at\": \"2025-11-17 06:44:29.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-84891B11\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06078e7-e809-4604-b562-74f06ad0f814\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 20:15:00.000000\", \"from_time\": \"2025-11-17 17:45:00.000000\", \"booking_id\": \"a06078e7-dd14-4253-90d4-80f0f727fbb6\", \"created_at\": \"2025-11-17 06:47:37.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-31A29FD3\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607a56-25a9-4b19-abae-234b9bc061b6\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 20:45:00.000000\", \"from_time\": \"2025-11-17 20:15:00.000000\", \"booking_id\": \"a0607a56-1ac1-4b5f-a555-e0f2d7b628dd\", \"created_at\": \"2025-11-17 06:51:37.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-38F2E944\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607a56-bc01-4381-aae6-e3a83acf3a6b\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 20:45:00.000000\", \"from_time\": \"2025-11-17 20:15:00.000000\", \"booking_id\": \"a0607a56-b13b-4b21-835a-75236d2f05b7\", \"created_at\": \"2025-11-17 06:51:38.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-34E649AB\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607a5f-42e2-4d2f-b99d-4f6b84626e14\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 20:45:00.000000\", \"from_time\": \"2025-11-17 20:15:00.000000\", \"booking_id\": \"a0607a5f-3864-4204-bcbb-422b5ce21cdb\", \"created_at\": \"2025-11-17 06:51:43.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-5EA909AC\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607a64-6a97-4a93-b8ec-3bfa2c0c48cf\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 20:45:00.000000\", \"from_time\": \"2025-11-17 20:15:00.000000\", \"booking_id\": \"a0607a64-5fd7-4626-b3ff-9f4575d8e74b\", \"created_at\": \"2025-11-17 06:51:47.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-C151556D\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607bc6-dd22-416b-a909-dbc1918344f6\", \"price\": 1500.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 11:05:00.000000\", \"from_time\": \"2025-11-18 10:30:00.000000\", \"booking_id\": \"a0607bc6-d1f3-475f-bcee-5fe202b037c0\", \"created_at\": \"2025-11-17 06:55:39.000000\", \"service_id\": \"9f76ceff-2efb-43d3-9fd7-f67d9a492f01\", \"booking_code\": \"BOOK-E5C5C27D\", \"booking_note\": null, \"status_request\": \"Pending\"}, {\"id\": \"a0607ce2-dc5f-45bf-9ce9-eb48a049d57d\", \"price\": 1500.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 11:50:00.000000\", \"from_time\": \"2025-11-18 11:15:00.000000\", \"booking_id\": \"a0607ce2-d0f3-4fd7-8a8c-b473f4922683\", \"created_at\": \"2025-11-17 06:58:45.000000\", \"service_id\": \"9f76ceff-2efb-43d3-9fd7-f67d9a492f01\", \"booking_code\": \"BOOK-5E7B32D3\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607d6a-1987-47fa-8a62-9801308d48a7\", \"price\": 1500.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 12:35:00.000000\", \"from_time\": \"2025-11-18 12:00:00.000000\", \"booking_id\": \"a0607d6a-0e96-42e4-9a1f-de90fe1e3adb\", \"created_at\": \"2025-11-17 07:00:14.000000\", \"service_id\": \"9f76ceff-2efb-43d3-9fd7-f67d9a492f01\", \"booking_code\": \"BOOK-F53F9C56\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607f3b-4ab1-4b0d-aea8-522079692cc4\", \"price\": 1500.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 13:20:00.000000\", \"from_time\": \"2025-11-18 12:45:00.000000\", \"booking_id\": \"a0607f3b-4015-4b2a-beff-32ea78cbb619\", \"created_at\": \"2025-11-17 07:05:18.000000\", \"service_id\": \"9f76ceff-2efb-43d3-9fd7-f67d9a492f01\", \"booking_code\": \"BOOK-036476C1\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607fd0-2b03-447a-b7e4-4014e7dfaebe\", \"price\": 1500.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 14:05:00.000000\", \"from_time\": \"2025-11-18 13:30:00.000000\", \"booking_id\": \"a0607fd0-1eda-419b-a562-9cabf9a2471a\", \"created_at\": \"2025-11-17 07:06:56.000000\", \"service_id\": \"9f76ceff-2efb-43d3-9fd7-f67d9a492f01\", \"booking_code\": \"BOOK-E9DD3C9A\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a060811c-e1bc-4cae-81b9-3eea70652820\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 14:45:00.000000\", \"from_time\": \"2025-11-18 14:15:00.000000\", \"booking_id\": \"a060811c-d61e-4835-8a99-6ca5fb2fbf68\", \"created_at\": \"2025-11-17 07:10:34.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-34EC9C18\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a060813c-9265-490f-a52b-0dbc127c8431\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 14:45:00.000000\", \"from_time\": \"2025-11-18 14:15:00.000000\", \"booking_id\": \"a060813c-87b3-4660-bc0e-70bdbe752580\", \"created_at\": \"2025-11-17 07:10:55.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-06EDAF9D\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a060826c-659c-4487-865d-5e434107cf27\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 15:15:00.000000\", \"from_time\": \"2025-11-18 14:45:00.000000\", \"booking_id\": \"a060826c-5899-498a-909f-38fdd43fde33\", \"created_at\": \"2025-11-17 07:14:14.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-2D741439\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608403-4e7f-4384-9267-127bb07da25e\", \"price\": 240.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 15:45:00.000000\", \"from_time\": \"2025-11-18 15:15:00.000000\", \"booking_id\": \"a0608403-441e-4eda-bb8b-4189b459db65\", \"created_at\": \"2025-11-17 07:18:41.000000\", \"service_id\": \"9fe999b1-9315-4bfd-a267-1719130fb891\", \"booking_code\": \"BOOK-BB352ACF\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608410-fc18-4e61-8099-bfc7eab28c66\", \"price\": 240.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 15:45:00.000000\", \"from_time\": \"2025-11-18 15:15:00.000000\", \"booking_id\": \"a0608410-f1d7-4913-9bc8-2d1cde1f8534\", \"created_at\": \"2025-11-17 07:18:50.000000\", \"service_id\": \"9fe999b1-9315-4bfd-a267-1719130fb891\", \"booking_code\": \"BOOK-DB3E84E1\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608619-84d1-46c6-9595-b65f02da56de\", \"price\": 400.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 16:15:00.000000\", \"from_time\": \"2025-11-18 15:45:00.000000\", \"booking_id\": \"a0608619-73d9-479c-b158-a1cd88db0c51\", \"created_at\": \"2025-11-17 07:24:31.000000\", \"service_id\": \"9f66d8df-c8a6-4128-8d07-484c06b5c046\", \"booking_code\": \"BOOK-65B0B1A1\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608619-8c28-480c-9a60-28945fe7a6b3\", \"price\": 395.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 16:45:00.000000\", \"from_time\": \"2025-11-18 16:15:00.000000\", \"booking_id\": \"a0608619-73d9-479c-b158-a1cd88db0c51\", \"created_at\": \"2025-11-17 07:24:31.000000\", \"service_id\": \"9f66d8e0-6455-4c4c-b97c-981714304f2a\", \"booking_code\": \"BOOK-65B0B1A1\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0608619-9196-4b41-8789-593a0eef1f52\", \"price\": 250.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 17:45:00.000000\", \"from_time\": \"2025-11-18 17:15:00.000000\", \"booking_id\": \"a0608619-73d9-479c-b158-a1cd88db0c51\", \"created_at\": \"2025-11-17 07:24:31.000000\", \"service_id\": \"9f66d8e0-6844-4aba-afda-f70c31e43dba\", \"booking_code\": \"BOOK-65B0B1A1\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0623559-81a1-45a9-8ffd-e0aede3de0a8\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-19 07:00:00.000000\", \"from_time\": \"2025-11-19 06:00:00.000000\", \"booking_id\": \"a0623559-7ab6-454c-8870-88d5f51b80ee\", \"created_at\": \"2025-11-18 03:30:22.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-DEA2C527\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0628473-5ddb-494d-96e0-3e8313d19559\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 16:50:00.000000\", \"from_time\": \"2025-11-18 16:45:00.000000\", \"booking_id\": \"a0628473-56c2-46da-9c81-c1ff5ac1b259\", \"created_at\": \"2025-11-18 07:11:33.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-14163BE2\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0628578-ec6c-4666-8fcc-6cbfec7ea5a5\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 17:05:00.000000\", \"from_time\": \"2025-11-18 17:00:00.000000\", \"booking_id\": \"a0628578-e595-45d8-87ae-facff0fe8b97\", \"created_at\": \"2025-11-18 07:14:25.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-6CB40945\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062c059-a94a-48da-9343-2ec7d4e58ec2\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 17:50:00.000000\", \"from_time\": \"2025-11-18 17:45:00.000000\", \"booking_id\": \"a062c059-a210-484e-baf2-4fa2916e0d9a\", \"created_at\": \"2025-11-18 09:59:03.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-4C50CC39\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062c220-28ff-463f-a969-a1a92be21b7c\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 18:05:00.000000\", \"from_time\": \"2025-11-18 18:00:00.000000\", \"booking_id\": \"a062c220-2463-4a4e-af7e-1f9a02b4f38d\", \"created_at\": \"2025-11-18 10:04:01.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-ECEE4A35\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062c306-bb6a-49f8-b2d1-4b04b3e88821\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 18:20:00.000000\", \"from_time\": \"2025-11-18 18:15:00.000000\", \"booking_id\": \"a062c306-b58e-4e05-80e7-bbfc627491bf\", \"created_at\": \"2025-11-18 10:06:32.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-BD19D30C\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062c448-1e98-4df0-896c-195e24c79dae\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 18:35:00.000000\", \"from_time\": \"2025-11-18 18:30:00.000000\", \"booking_id\": \"a062c448-1836-4d6b-a9c6-80f3446df527\", \"created_at\": \"2025-11-18 10:10:02.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-1A4D8B71\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062c6e1-2fe6-4ae8-9a39-002aa3e8fb26\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 08:05:00.000000\", \"from_time\": \"2025-11-17 08:00:00.000000\", \"booking_id\": \"a062c6e1-2ae8-4ea5-aadf-552eff4c0e20\", \"created_at\": \"2025-11-18 10:17:18.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-F1A7E8AE\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062cbc6-9812-40f2-8ea2-2b54aeacdf0b\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 17:50:00.000000\", \"from_time\": \"2025-11-18 17:45:00.000000\", \"booking_id\": \"a062cbc6-902a-4139-a9d8-47360fcde7cb\", \"created_at\": \"2025-11-18 10:31:00.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-15B114D9\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06620ea-3c24-464d-bf4c-c69b9842ed53\", \"price\": 1500000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-20 09:50:00.000000\", \"from_time\": \"2025-11-20 09:15:00.000000\", \"booking_id\": \"a06620ea-3663-4e48-b8a7-eed0b7bd4bc6\", \"created_at\": \"2025-11-20 02:16:33.000000\", \"service_id\": \"9f76ceff-2efb-43d3-9fd7-f67d9a492f01\", \"booking_code\": \"BOOK-A840B15F\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a066b827-6ecf-4d0f-8597-8d76ab165e66\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-20 17:30:00.000000\", \"from_time\": \"2025-11-20 16:30:00.000000\", \"booking_id\": \"a066b827-5ca1-4002-9403-1e947d49309f\", \"created_at\": \"2025-11-20 09:19:26.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-6FC7B048\", \"booking_note\": null, \"status_request\": \"Pending\"}, {\"id\": \"a0679a01-22e5-490e-9424-94107fbb24f9\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-21 08:05:00.000000\", \"from_time\": \"2025-11-21 08:00:00.000000\", \"booking_id\": \"a0679a01-1cbd-4666-ac58-66fa646b6ffb\", \"created_at\": \"2025-11-20 19:50:58.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-1D3F6BA3\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06873b0-258d-4392-a07a-3d641ee9c25c\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-21 13:05:00.000000\", \"from_time\": \"2025-11-21 13:00:00.000000\", \"booking_id\": \"a06873b0-1f33-4e60-ba00-5cd697cfdd90\", \"created_at\": \"2025-11-21 05:59:39.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-F38339CA\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06873b0-2665-4423-87e6-d3d87f2f061f\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-21 13:05:00.000000\", \"from_time\": \"2025-11-21 13:00:00.000000\", \"booking_id\": \"a06873b0-1f73-4c33-af93-1b2fd5990ff9\", \"created_at\": \"2025-11-21 05:59:39.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-F38339CA\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0699331-4dc2-4bd1-8848-a19004442c3a\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-22 02:35:00.000000\", \"from_time\": \"2025-11-22 02:30:00.000000\", \"booking_id\": \"a0699331-4482-43c8-a619-5a115f13a030\", \"created_at\": \"2025-11-21 19:23:34.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-FCDE12A8\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a06aa12e-1646-4a13-892a-c004f6463856\", \"price\": 10000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-22 15:05:00.000000\", \"from_time\": \"2025-11-22 15:00:00.000000\", \"booking_id\": \"a06aa12e-0f88-4071-8503-1a8a8330c151\", \"created_at\": \"2025-11-22 07:58:31.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-86823E2B\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}]"
+    },
+    {
+      "id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+      "first_name": "quy",
+      "last_name": null,
+      "tenant_id": "9",
+      "name": "quy ",
+      "avatar": null,
+      "availability": [
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-11",
+          "hours": [
+            {
+              "from": "2025-11-11 08:00:00",
+              "to": "2025-11-11 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-12",
+          "hours": [
+            {
+              "from": "2025-11-12 08:00:00",
+              "to": "2025-11-12 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f938846-e5d7-480f-baf9-3de90df378d0",
+          "location_name": "Landmark 81 Tower",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-13",
+          "hours": [
+            {
+              "from": "2025-11-13 06:00:00",
+              "to": "2025-11-13 18:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-14",
+          "hours": [
+            {
+              "from": "2025-11-14 08:00:00",
+              "to": "2025-11-14 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-15",
+          "hours": [
+            {
+              "from": "2025-11-15 00:00:00",
+              "to": "2025-11-15 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-17",
+          "hours": [
+            {
+              "from": "2025-11-17 08:00:00",
+              "to": "2025-11-17 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng heehee",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-18",
+          "hours": [
+            {
+              "from": "2025-11-18 08:00:00",
+              "to": "2025-11-18 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-20",
+          "hours": [],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-21",
+          "hours": [
+            {
+              "from": "2025-11-21 08:00:00",
+              "to": "2025-11-21 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-22",
+          "hours": [
+            {
+              "from": "2025-11-22 00:00:00",
+              "to": "2025-11-22 21:30:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-24",
+          "hours": [
+            {
+              "from": "2025-11-24 08:00:00",
+              "to": "2025-11-24 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        },
+        {
+          "therapist_id": "d8036ffd-f2b0-4e55-ad07-1e1bb2268a11",
+          "location_id": "9f6957d6-16bf-44f7-942a-7676e2fa9a38",
+          "location_name": "181 Cao th\u1eafng",
+          "rate_per_hour": "0.00",
+          "date": "2025-11-25",
+          "hours": [
+            {
+              "from": "2025-11-25 08:00:00",
+              "to": "2025-11-25 19:00:00",
+              "status": "on"
+            }
+          ],
+          "working_type": "parttime"
+        }
+      ],
+      "brand_id": null,
+      "specialty": null,
+      "contact": {
+        "email": "quytho@gmail.com",
+        "phone_number": "+840346062720"
+      },
+      "skills": null,
+      "years_of_experience": 0,
+      "certification_details": null,
+      "status": "ACTIVE",
+      "working_type": "parttime",
+      "color": "BBADFF",
+      "services": [
+        {
+          "id": "9f66d8dd-d8c9-4153-bdfb-9e26af8b140a",
+          "name": "Top Eyeliner- New treatment",
+          "price": 895,
+          "duration": "90",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "7",
+          "beforeTouchUpDate": 65
+        },
+        {
+          "id": "9f66d8dd-f0ea-4d44-9fe6-4f9939f58118",
+          "name": "Touch up <3 months",
+          "price": 350000,
+          "duration": "60",
+          "visibility": "public",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8dd-fde8-46dd-bd51-d555b861b033",
+          "name": "Touch up 3 months - 6 months",
+          "price": 450,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-2402-4e2b-a7e4-a0b0f6f736fd",
+          "name": "Touch up >6 months  - 1 year",
+          "price": 550,
+          "duration": "60",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "8",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-284e-4230-98eb-6fcf55f6cd34",
+          "name": "Microblading\/ Ombre brows + Lip",
+          "price": 1790,
+          "duration": "45",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-2eec-4acd-ab63-af0048f324ea",
+          "name": "Combination + Lip",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-426a-4305-92be-87554e741667",
+          "name": "Micro + Ombre brows + Eyeliner | Top",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-54c1-4e15-96db-21ffe9cc0697",
+          "name": "Micro + Ombre brows + Eyeliner | Top + Bottom",
+          "price": 1890,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-677c-43d1-9749-dea246e36ea9",
+          "name": "Micro + Ombre brows + Eyeliner | Lash Enhancement",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        },
+        {
+          "id": "9f66d8de-714f-4182-bfb4-545fe5451e46",
+          "name": "Lip + Eyeliner | Top",
+          "price": 1790,
+          "duration": "0",
+          "visibility": "private",
+          "max_discount": 100,
+          "is_complementary": 0,
+          "service_group_id": "9",
+          "beforeTouchUpDate": 0
+        }
+      ],
+      "locations": ["9f938846-e5d7-480f-baf9-3de90df378d0", "9f6957d6-16bf-44f7-942a-7676e2fa9a38"],
+      "service_bookings": "[{\"id\": \"a05f162a-2edf-4eca-b4ab-91858e33d687\", \"price\": 200.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 11:30:00.000000\", \"from_time\": \"2025-11-17 09:00:00.000000\", \"booking_id\": \"a05f162a-24d4-47e9-81a1-b13ea805c9eb\", \"created_at\": \"2025-11-16 14:15:41.000000\", \"service_id\": \"a04c9b6c-6271-4a2d-bde1-85341415ba25\", \"booking_code\": \"BOOK-2D6D9219\", \"booking_note\": null, \"status_request\": \"Pending\"}, {\"id\": \"a0607c18-97ea-4215-aff0-3f9e42f45b8c\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 15:30:00.000000\", \"from_time\": \"2025-11-17 14:00:00.000000\", \"booking_id\": \"a0607c18-8e22-493f-ad15-aba45815dd15\", \"created_at\": \"2025-11-17 06:56:32.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-E26DEE21\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607c1e-0e59-47af-8d45-1f4e9f4aa81d\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 15:30:00.000000\", \"from_time\": \"2025-11-17 14:00:00.000000\", \"booking_id\": \"a0607c1e-0329-4725-87fd-bdaa3fbe60d8\", \"created_at\": \"2025-11-17 06:56:36.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-DA6E0628\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0607da2-26aa-408e-b691-68fdb5b1df85\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 17:00:00.000000\", \"from_time\": \"2025-11-17 15:30:00.000000\", \"booking_id\": \"a0607da2-1b78-4e17-ac75-455bf24de8c6\", \"created_at\": \"2025-11-17 07:00:50.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-C582F984\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a060904a-500b-4d40-a0ab-304f307c6316\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 18:30:00.000000\", \"from_time\": \"2025-11-17 17:00:00.000000\", \"booking_id\": \"a060904a-4521-4656-8e7f-b600d951cddd\", \"created_at\": \"2025-11-17 07:53:00.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-8B2E2A17\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0609086-0eff-4017-9d60-5a58c0fce6ad\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 20:00:00.000000\", \"from_time\": \"2025-11-17 18:30:00.000000\", \"booking_id\": \"a0609086-03d9-4b01-b4c8-a2be863d697b\", \"created_at\": \"2025-11-17 07:53:40.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-EBBCDDAA\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0609a2d-a7d0-428d-8ab3-a21feacb43e2\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 09:30:00.000000\", \"from_time\": \"2025-11-18 08:00:00.000000\", \"booking_id\": \"a0609a2d-9688-416d-b045-9d421a865ae8\", \"created_at\": \"2025-11-17 08:20:39.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-38DC91EB\", \"booking_note\": null, \"status_request\": \"Rejected\"}, {\"id\": \"a0609a53-20a7-43f4-868b-b6b0231d1f39\", \"price\": 895.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 11:00:00.000000\", \"from_time\": \"2025-11-18 09:30:00.000000\", \"booking_id\": \"a0609a53-1af6-4ad7-987d-edcaf37c5fbc\", \"created_at\": \"2025-11-17 08:21:04.000000\", \"service_id\": \"9f66d8dd-d8c9-4153-bdfb-9e26af8b140a\", \"booking_code\": \"BOOK-FC8D1394\", \"booking_note\": null, \"status_request\": \"Rejected\"}, {\"id\": \"a0609a53-27c1-4771-a88f-8d14fcbe27f2\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-17 21:00:00.000000\", \"from_time\": \"2025-11-17 20:00:00.000000\", \"booking_id\": \"a0609a53-1af6-4ad7-987d-edcaf37c5fbc\", \"created_at\": \"2025-11-17 08:21:04.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-FC8D1394\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a062cdf1-3b95-4867-841c-627f0faf5048\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-18 18:45:00.000000\", \"from_time\": \"2025-11-18 17:45:00.000000\", \"booking_id\": \"a062cdf1-3552-4046-a548-0e01347bda44\", \"created_at\": \"2025-11-18 10:37:03.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-66FFF779\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}, {\"id\": \"a0679a01-281b-42bb-9fbc-d95a4019a511\", \"price\": 350000.00, \"status\": \"Waiting\", \"to_time\": \"2025-11-21 09:00:00.000000\", \"from_time\": \"2025-11-21 08:00:00.000000\", \"booking_id\": \"a0679a01-1cbd-4666-ac58-66fa646b6ffb\", \"created_at\": \"2025-11-20 19:50:58.000000\", \"service_id\": \"9f66d8dd-f0ea-4d44-9fe6-4f9939f58118\", \"booking_code\": \"BOOK-1D3F6BA3\", \"booking_note\": null, \"status_request\": \"AnyTherapist\"}]"
+    }
+  ],
+  "pagination": {
+    "current_page": 1,
+    "per_page": 9,
+    "total": 4,
+    "last_page": 1,
+    "from": 1,
+    "to": 4
+  }
+}

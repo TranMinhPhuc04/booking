@@ -1,0 +1,134 @@
+/* Override react-date-range input border */
+.rdrDateInput {
+  border: none !important;
+  outline: none !important;
+}
+
+.rdrDateInput:focus {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.rdrDateInput:hover {
+  border: none !important;
+}
+
+/* Override input focus state */
+.rdrDateInput input:focus {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.rdrDateInput input {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Override any blue border from react-date-range */
+.rdrDateRangeWrapper * {
+  border-color: transparent !important;
+}
+
+.rdrDateRangeWrapper input {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Sticky columns styling - starting from Treatment ID (column index 6) */
+.MuiTableContainer-root {
+  overflow-x: auto !important;
+}
+
+.MuiTableCell-root[data-sticky='true'] {
+  position: sticky !important;
+  z-index: 2 !important;
+  background-color: #fff6ed !important;
+}
+
+.MuiTableCell-root[data-sticky='true']:hover {
+  background-color: #ffe4d6 !important;
+}
+
+.MuiTableHead-root .MuiTableCell-root[data-sticky='true'] {
+  background-color: #fdd1b3 !important;
+  z-index: 3 !important;
+}
+
+/* Calculate left position for each sticky column starting from Treatment ID */
+.MuiTableCell-root[data-sticky='true'][data-column-index='6'] {
+  left: 0px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='7'] {
+  left: 130px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='8'] {
+  left: 260px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='9'] {
+  left: 390px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='10'] {
+  left: 520px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='11'] {
+  left: 650px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='12'] {
+  left: 780px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='13'] {
+  left: 910px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='14'] {
+  left: 1040px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='15'] {
+  left: 1170px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='16'] {
+  left: 1300px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='17'] {
+  left: 1430px !important;
+}
+
+.MuiTableCell-root[data-sticky='true'][data-column-index='18'] {
+  left: 1560px !important;
+}
+
+/* Ensure proper z-index for sticky columns */
+.MuiTableHead-root .MuiTableCell-root[data-sticky='true'] {
+  z-index: 4 !important;
+}
+
+.MuiTableBody-root .MuiTableCell-root[data-sticky='true'] {
+  z-index: 3 !important;
+}
+
+/* Add shadow effect for better visual separation */
+.MuiTableCell-root[data-sticky='true']:not([data-column-index='6']) {
+  box-shadow: inset 2px 0 0 rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Ensure table has proper width for horizontal scrolling */
+.MuiTable-root {
+  min-width: 100% !important;
+}
+
+/* Ensure sticky columns work properly with Material-React-Table */
+.MuiTableContainer-root .MuiTable-root {
+  min-width: max-content !important;
+}

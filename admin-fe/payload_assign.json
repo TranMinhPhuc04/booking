@@ -1,0 +1,14 @@
+{
+  "therapist_id": "1ae6e03d-3c4f-4ff7-9a66-ebe4297428a8",
+  "service_id": "9fb91166-ef2f-4329-a643-0a68ca51130c",
+  "price": "495.00",
+  "from_time": "2025-11-13 15:00:00",
+  "to_time": "2025-11-13 15:01:00",
+  "status_request": "Pending",
+  "booking_note": null,
+  "updated_by": "demo assigned Initial Brow Tattoo to therapist LIN null with time slot 2025-11-13 03:00 PM",
+  "end_time": null,
+  "instructions": null,
+  "cancel_reason": "",
+  "discount_amount": 180
+}

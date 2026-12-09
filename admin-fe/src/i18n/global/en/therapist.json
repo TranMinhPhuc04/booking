@@ -1,0 +1,240 @@
+{
+    "title": "Therapists Management",
+  "tabs": {
+    "therapists": "Therapists",
+    "timesheet": "Timesheet",
+    "priceTiers": "Price tiers"
+  },
+    "placeholders": {
+      "search": "Search therapists..."
+    },
+  
+    "availability": {
+      "notSpecified": "Not specified",
+      "break": "Break",
+      "off": "Off"
+    },
+    "card": {
+      "workingToday": "Not working today",
+      "workingType": {
+        "parttime": "Part-time",
+        "fulltime": "Full-time"
+      },
+      "locationNA": "N/A",
+      "menu": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "confirmDelete": {
+        "message": "Do you want to delete this therapist?",
+        "cancel": "Cancel",
+        "delete": "Delete"
+      },
+      "services": {
+        "title": "Services",
+        "count": "{{count}} Services",
+        "empty": "No services available"
+      }
+    },
+    "bookingModal": {
+      "message": "This therapist still has active bookings. You must assign those bookings to another therapist before you can delete them",
+      "ok": "OK"
+    },
+    "list": {
+      "foundPrefix": "Found",
+      "totalPrefix": "Total",
+      "therapistSingular": "therapist",
+      "therapistPlural": "therapists"
+    },
+    "notifications": {
+      "createdSuccess": "Created therapist successfully",
+      "createdFailed": "Create therapist failed",
+      "updatedSuccess": "Updated therapist successfully",
+      "updatedFailed": "Updated therapist failed",
+      "deletedSuccess": "Deleted therapist successfully",
+      "deletedFailed": "Deleted therapist failed",
+      "unexpected": "An unexpected error occurred!"
+    },
+    "create": {
+      "title": "Create Therapist",
+      "heading": "Create Therapist",
+      "sections": {
+        "job": "Job Information",
+        "payment": "Payment Information",
+        "workLocation": "Work location*",
+        "workLocationHint": "Set availability for bookings."
+      },
+      "gender": {
+        "label": "Gender",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "placeholder": "Select gender"
+      },
+      "workingType": {
+        "label": "Working type",
+        "fulltime": "Fulltime",
+        "parttime": "Part time"
+      },
+      "fields": {
+        "fullName": {
+          "label": "Full Name*",
+          "placeholder": "Enter full name"
+        },
+        "email": {
+          "label": "Email*",
+          "placeholder": "Enter email"
+        },
+        "dateOfBirth": {
+          "label": "Date of birth"
+        },
+        "phone": {
+          "label": "Phone Number*",
+          "placeholder": "Enter phone number"
+        },
+        "services": {
+          "label": "Services*",
+          "placeholderSingle": "Select service",
+          "placeholder": "Select services"
+        },
+        "experience": {
+          "label": "Years Of Experience",
+          "placeholder": "Enter years of experience"
+        },
+        "certification": {
+          "label": "Certification/Licenses",
+          "placeholder": "Enter certification/licenses"
+        },
+        "specialty": {
+          "label": "Specialty",
+          "placeholder": "Enter specialty"
+        },
+        "ratePerHour": {
+          "label": "Rate per hour",
+          "placeholder": "Enter rate per hour"
+        },
+        "accountNumber": {
+          "label": "Account number",
+          "placeholder": "Enter account number"
+        },
+        "bankName": {
+          "label": "Bank name",
+          "placeholder": "Enter bank name"
+        },
+        "swiftCode": {
+          "label": "Swift code",
+          "placeholder": "Enter swift code"
+        },
+        "workLocation": {
+          "label": "Work location*",
+          "placeholderSingle": "Select location",
+          "placeholder": "Select locations"
+        }
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "submit": "Create Therapist"
+      },
+      "notifications": {
+        "fetchServicesFailed": "Failed to fetch services"
+      }
+    },
+    "detail": {
+      "title": "Therapist Details",
+      "heading": "Therapist Details",
+      "sections": {
+        "job": "Job Information",
+        "payment": "Payment Information",
+        "workLocation": "Work location*"
+      },
+      "gender": {
+        "label": "Gender",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "placeholder": "Select gender"
+      },
+      "fields": {
+        "fullName": {
+          "label": "Full Name*",
+          "placeholder": "Enter full name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Enter email",
+          "note": "Email cannot be changed after account creation"
+        },
+        "dateOfBirth": {
+          "label": "Date of birth"
+        },
+        "phone": {
+          "label": "Phone Number",
+          "placeholder": "Enter phone number"
+        },
+        "services": {
+          "label": "Services*",
+          "placeholder": "Select services"
+        },
+        "experience": {
+          "label": "Years Of Experience",
+          "placeholder": "Enter years of experience"
+        },
+        "certification": {
+          "label": "Certification/Licenses",
+          "placeholder": "Enter certification/licenses"
+        },
+        "specialty": {
+          "label": "Specialty",
+          "placeholder": "Enter specialty"
+        },
+        "ratePerHour": {
+          "label": "Rate per hour",
+          "placeholder": "Enter rate per hour"
+        },
+        "accountNumber": {
+          "label": "Account number",
+          "placeholder": "Enter account number"
+        },
+        "bankName": {
+          "label": "Bank name",
+          "placeholder": "Enter bank name"
+        },
+        "swiftCode": {
+          "label": "Swift code",
+          "placeholder": "Enter swift code"
+        },
+        "workLocation": {
+          "label": "Work location*",
+          "placeholderSingle": "Select location",
+          "placeholder": "Select locations"
+        }
+      },
+      "workingType": {
+        "label": "Working type",
+        "fulltime": "Fulltime",
+        "parttime": "Part time"
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "save": "Save Changes"
+      },
+      "errors": {
+        "cannotChangeLocation": "Cannot change location: therapist has upcoming bookings in the removed location(s)."
+      }
+    },
+    "validation": {
+      "fullNameRequired": "Full name is required",
+      "selectOneService": "Please select at least one service",
+      "servicesRequired": "Services are required",
+      "selectOneLocation": "Please select at least one location",
+      "locationsRequired": "Locations are required",
+      "phoneRequired": "Phone number is required",
+      "emailInvalid": "Invalid email format",
+      "emailRequired": "Email is required"
+    },
+    "breadcrumbs": {
+      "list": "Therapists",
+      "create": "Create Therapist",
+      "detail": "Therapist Details"
+    }
+  }

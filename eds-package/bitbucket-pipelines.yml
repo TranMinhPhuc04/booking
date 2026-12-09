@@ -1,0 +1,22 @@
+image: atlassian/default-image:3
+definitions:
+  services:
+    docker:
+      memory: 2048
+pipelines:
+  branches:
+    dev:
+      - step:
+          name: Build and Test
+          script:
+            - IMAGE_NAME=$BITBUCKET_REPO_SLUG
+            - VERSION=$BITBUCKET_BRANCH
+            - echo "$ENV_DEV" | tr ' ' '\n ' > .env
+            - echo ${DOCKERHUB_PASSWORD} | docker login --username "$DOCKERHUB_USERNAME" --password-stdin
+            - docker build . --tag "$DOCKERHUB_USERNAME"/"${DOCKER_REPO}:${IMAGE_NAME}"
+            - docker push "$DOCKERHUB_USERNAME"/"${DOCKER_REPO}:${IMAGE_NAME}"
+          services:
+            - docker
+          size: 2x
+          caches:
+            - docker
